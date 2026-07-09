@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quotation: Dell Tiny & Monitors — Kamal Kant Tiwari</title>
+<!-- Google Fonts -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ✅ KKT ULTRA PRO THEME VARIABLES */
+:root {
+  --bg: #0d0d1a;
+  --card: rgba(255,255,255,0.04);
+  --border: rgba(255,255,255,0.10);
+  --gold: #f7c948;
+  --green: #00e676; 
+  --brand-new: #00b8d4;
+  --text: #f0f0f0;
+  --muted: #888;
+  --amz-red: #cc0c39;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Inter',sans-serif; background:linear-gradient(135deg,#0d0d1a 0%,#151530 60%,#0a1020 100%); color:var(--text); min-height:100vh; overflow-x: hidden; }
+
+/* ✅ HIDE SCROLLBAR BUT KEEP SCROLLING & LOCK BACKGROUND */
+::-webkit-scrollbar { display: none; }
+* { -ms-overflow-style: none; scrollbar-width: none; }
+body.modal-open { overflow: hidden; }
+
+/* ✅ बैकग्राउंड पार्टिकल्स एनीमेशन */
+body::before { content:''; position:fixed; top:0;left:0;width:100%;height:100%; background:radial-gradient(circle at 20% 20%,rgba(0,184,212,.08) 0%,transparent 50%),radial-gradient(circle at 80% 80%,rgba(0,80,157,.08) 0%,transparent 50%); pointer-events:none; z-index:0; }
+.particles { position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden; }
+.particle { position:absolute;border-radius:50%;background:rgba(0,184,212,.2);animation:pFloat linear infinite; }
+@keyframes pFloat { 0%{transform:translateY(100vh) rotate(0deg);opacity:0} 10%,90%{opacity:1} 100%{transform:translateY(-10vh) rotate(720deg);opacity:0} }
+
+.wrap { max-width:1400px;margin:0 auto;padding:20px;position:relative;z-index:1; }
+
+/* ✅ ब्रांड हेडर */
+.brand-hdr {
+  padding: 10px 26px; border: none; 
+  box-shadow: inset -2px 0px 10px rgba(78, 171, 42, 0.1), 0 12px 40px rgba(0, 0, 0, 0.6);
+  background: linear-gradient(to right, #05131c 0%, #05131c 120px, rgba(2, 66, 91, 0.95) 180px, rgba(78, 171, 42, 0.15) 100% );
+  border-radius:16px; margin-bottom:20px; display:flex; align-items:center; justify-content:space-between;
+  flex-wrap:wrap; gap:16px; backdrop-filter:blur(20px);
+}
+.bl { display:flex;align-items:center;gap:14px; }
+.av { width: 130px; height: 130px; position: relative; margin-left: -30px; margin-top: -25px; margin-bottom: -22px; z-index: 100; }
+.kkt-logo-img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(4px 6px 6px rgba(0, 0, 0, 0.65)); animation: heartbeat 2.5s infinite ease-in-out; }
+@keyframes heartbeat { 0% { transform: scale(1); } 15% { transform: scale(1.08); } 30% { transform: scale(1); } 45% { transform: scale(1.05); } 60% { transform: scale(1); } 100% { transform: scale(1); } }
+.bn { font-size:20px;font-weight:800;background:linear-gradient(135deg,#fff,var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text; }
+.bs { font-size:10px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:2px;margin-top:2px; }
+.br { display:flex;align-items:center;gap:18px;flex-wrap:wrap; }
+.cr { display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(255,255,255,.85); }
+.qref { background:rgba(247,201,72,.14);border:1px solid rgba(247,201,72,.3);border-radius:8px;padding:6px 12px;text-align:center; }
+.ql { font-size:8px;color:var(--gold);text-transform:uppercase;letter-spacing:1px; }
+.qv { font-size:13px;font-weight:700;color:#fff; }
+
+@media (max-width: 768px) {
+  .brand-hdr { padding: 10px 15px; background: linear-gradient(to right, #05131c 0%, #05131c 80px, rgba(2, 66, 91, 0.95) 140px, rgba(78, 171, 42, 0.15) 100%); margin-bottom: 20px; }
+  .av { width: 90px; height: 90px; margin-left: -20px; margin-top: -15px; margin-bottom: -15px; }
+  .bn { font-size: 18px; margin-bottom: 2px; }
+  .bs { font-size: 9px; line-height: 1.2; }
+  .br { display: none !important; }
+  .mob-only-phone { display: block !important; }
+}
+
+/* ✅ MAIN DASHBOARD */
+.dashboard-top { display: flex; flex-direction: column; gap: 20px; margin-bottom: 30px; }
+@media (min-width: 992px) { 
+   .dashboard-top { flex-direction: row; align-items: stretch; } 
+   /* 🚀 DYNAMIC HEIGHT: 920px हटा दिया। अब लेफ्ट पैनल कंटेंट (इमेज) के हिसाब से हाइट तय करेगा */
+   .dash-left, .right-panel-wrapper { flex: 1; min-width: 0; height: auto; } 
+   .right-panel-wrapper { display: flex; flex-direction: column; }
+   /* 🚀 PERFECT SYNC: min-height: 0; राइट कार्ड को लेफ्ट से बड़ा नहीं होने देगा, एक्स्ट्रा डेटा अंदर स्क्रॉल होगा */
+   .dash-right { flex: 1; min-height: 0; display: flex; flex-direction: column; margin-bottom: 15px; }
+}
+.dash-left { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 25px; backdrop-filter: blur(10px); display: flex; flex-direction: column; }
+.dash-right { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 25px; backdrop-filter: blur(10px); display: flex; flex-direction: column; overflow: hidden; }
+
+/* 🚀 Action Buttons ko niche lock karne ke liye */
+.action-btns { display: flex; gap: 12px; margin-top: auto; flex-shrink: 0; width: 100%; }
+/* 🚀 Left Panel Config Table Scroll (सिर्फ 8-10 लाइनें दिखेंगी, बाकी के लिए स्मार्ट स्क्रॉल) */
+.specs-grid-table { display: flex; flex-direction: column; overflow: hidden; margin-top: auto; }
+#dynamicConfigTable { overflow-y: auto; max-height: 240px; padding-right: 10px; flex-grow: 1; }
+#dynamicConfigTable::-webkit-scrollbar { display: block; width: 5px; }
+#dynamicConfigTable::-webkit-scrollbar-thumb { background: var(--brand-new); border-radius: 5px; }
+#dynamicConfigTable::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); }
+
+/* 🚀 Right Panel Smart Scrollbar (यह भी अपनी फिक्स हाइट में ही रहकर स्क्रॉल करेगा) */
+.r-tab-content { flex-grow: 1; overflow-y: auto; padding-right: 8px; }
+.r-tab-content::-webkit-scrollbar { display: block; width: 5px; }
+.r-tab-content::-webkit-scrollbar-thumb { background: var(--brand-new); border-radius: 5px; }
+.r-tab-content::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); }
+
+.badge { display:inline-block; background:rgba(0,184,212,.15); color:var(--brand-new); padding:5px 14px; border-radius:50px; font-size:11px; font-weight:800; letter-spacing:1px; text-transform:uppercase; margin-bottom:12px; border:1px solid rgba(0,184,212,.3); }
+h1.pkg-title { font-size:clamp(24px, 3vw, 32px); font-weight:900; color:#fff; line-height:1.2; margin-bottom: 8px; }
+
+/* 🚀 KKT NEW DYNAMIC CSS */
+.kkt-switch-btns { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+/* 🚀 Medium Golden Default Buttons (Premium Look) */
+/* 🚀 Premium Carbon Glass Default Buttons (Ultra-Pro Tech Look) */
+.k-btn { flex: 1; min-width: 110px; background: rgba(42, 61, 115, 0.715); border: 1px solid rgba(255, 255, 255, 0.15); color: rgba(255, 255, 255, 0.85); padding: 5px 12px; border-radius: 8px; font-size: 12px; font-weight: 800; cursor: pointer; transition: 0.3s; text-align: center; box-shadow: inset 0 2px 5px rgba(255, 255, 255, 0.05), 0 4px 10px rgba(0,0,0,0.3); backdrop-filter: blur(5px); }
+.k-btn:hover { background: rgba(0, 184, 212, 0.1); border-color: rgba(0, 184, 212, 0.6); color: #fff; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0, 184, 212, 0.2); }
+
+/* 🚀 Active State (Blue Gradient - Kept exactly the same) */
+.k-btn.active { background: linear-gradient(135deg, #00b8d4, #0052d4); color: #fff; border-color: #00e676; box-shadow: 0 5px 15px rgba(0, 184, 212, 0.4); transform: translateY(-2px); }
+
+/* 🚀 Force-Apply CSS to clear everything else */
+.hero-slider-box { 
+    width: 100% !important; 
+    height: 480px !important; 
+    flex-shrink: 0 !important; 
+    border-radius: 12px !important; 
+    margin-bottom: 20px !important; 
+    position: relative !important; 
+    overflow: hidden !important; 
+    display: flex !important; 
+    align-items: center !important; 
+    justify-content: center !important; 
+    border: 1px solid rgba(0,0,0,0.1) !important; 
+    
+    /* Pehle ka sab kuch delete karke yeh force kar rahe hain */
+    background-image: none !important; 
+    background-color: #f5f5f7 !important; /* Apple style light grey base */
+    background: radial-gradient(circle at 50% 50%, #754f7d75 0%, #47424b 100%) !important;
+    
+    /* Animation - itna slow ki bas feeling aaye */
+    animation: ultraSlowFade 60s ease infinite !important;
+    
+    box-shadow: inset 0 0 60px rgba(0,0,0,0.03), 0 4px 15px rgba(0,0,0,0.05) !important;
+}
+
+@keyframes ultraSlowFade {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 🚀 Animation for Moving Colors */
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+/* (::before वाला पुराना डॉट कोड हटा दिया गया है) */
+
+/* 🚀 Perfect Centering Logic for ALL Image Sizes/Aspect Ratios */
+.h-slide { position: absolute; top: 50%; left: 50%; max-width: 92%; max-height: 92%; width: auto; height: auto; object-fit: contain; opacity: 0; transition: opacity 1.2s ease-in-out, transform 1.2s ease-in-out; transform: translate(-50%, -50%) scale(0.96); z-index: 2; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.6)); }
+.h-slide.active { opacity: 1; transform: translate(-50%, -50%) scale(1.02); }
+
+/* 🚀 Thumbnails Row Fix: (flex-shrink: 0 से ये सिकुड़ेंगे नहीं, और overflow-y: hidden से वर्टिकल स्क्रॉल हट जाएगा) */
+.kkt-thumb-row { display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden; padding: 5px 0 15px 0; scroll-behavior: smooth; flex-shrink: 0; min-height: 95px; align-items: center; }
+/* 🚀 Custom Smart Scrollbar for Thumbnails */
+.kkt-thumb-row::-webkit-scrollbar { display: block; height: 6px; }
+.kkt-thumb-row::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); border-radius: 10px; }
+.kkt-thumb-row::-webkit-scrollbar-thumb { background: var(--brand-new); border-radius: 10px; }
+.kkt-thumb-row { scrollbar-width: thin; scrollbar-color: var(--brand-new) rgba(255,255,255,0.05); }
+
+.kkt-thumb { width: 70px; height: 70px; border: 2px solid transparent; border-radius: 8px; cursor: pointer; padding: 4px; background: rgba(0,0,0,0.4); transition: 0.3s; flex-shrink: 0; opacity: 0.6; }
+.kkt-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.kkt-thumb:hover { opacity: 1; border-color: rgba(255,255,255,0.5); }
+.kkt-thumb.active { border-color: var(--brand-new); opacity: 1; background: rgba(0,184,212,0.1); box-shadow: 0 0 10px rgba(0,184,212,0.4); }
+
+/* 🚀 Trust Badges - Dynamic Single Line Logic */
+.trust-badges { 
+    display: flex; 
+    gap: 8px; 
+    flex-wrap: nowrap; /* 👈 लाइन टूटने नहीं देगा */
+    margin-bottom: 25px; 
+    width: 100%; 
+    align-items: center; 
+}
+
+.t-badge { 
+    flex: 1; /* 👈 तीनों बैजेस को बराबर जगह मिलेगी */
+    white-space: nowrap; /* 👈 टेक्स्ट को नीचे जाने से रोकेगा */
+    font-size: clamp(7px, 1vw, 11px); /* 👈 मैजिक: स्क्रीन के हिसाब से फॉन्ट छोटा-बड़ा होगा */
+    text-align: center; 
+    padding: 6px 4px; 
+    background: rgba(4, 255, 58, 0.136); 
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    border-radius: 15px; 
+    overflow: hidden; 
+    text-overflow: ellipsis; /* अगर मोबाइल बहुत ही ज्यादा छोटा हुआ, तो '...' आ जाएगा पर लेआउट नहीं टूटेगा */
+}
+
+/* 🚀 Mobile View Optimization */
+@media (max-width: 768px) { 
+    .trust-badges { gap: 4px; }
+    .t-badge { 
+        font-size: clamp(7.5px, 2.5vw, 11px); /* मोबाइल पर फॉन्ट और छोटा होकर फिट हो जाएगा */
+        padding: 6px 2px; 
+        letter-spacing: -0.3px; 
+    }
+}
+
+.kkt-tabs { display: flex; gap: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 20px; padding-bottom: 5px; }
+.kkt-tabs .t-btn { background: transparent; border: none; color: var(--muted); font-size: 15px; font-weight: 800; cursor: pointer; padding: 8px 10px; position: relative; transition: 0.3s; }
+.kkt-tabs .t-btn.active { color: var(--gold); }
+.kkt-tabs .t-btn.active::after { content: ''; position: absolute; bottom: -6px; left: 0; width: 100%; height: 2px; background: var(--gold); }
+
+.feat-list { list-style: none; }
+.feat-list li { font-size: 14px; color: #fff; margin-bottom: 12px; padding-left: 28px; position: relative; line-height: 1.5; font-weight: 500; }
+.feat-list li::before { content: '✅'; position: absolute; left: 0; top: 1px; font-size: 14px; }
+.feat-list li strong { color: var(--gold); }
+
+/* 🚀 Action Buttons Aligned Perfectly to Bottom (लेफ्ट और राइट का लेवल बराबर) */
+.action-btns { display:flex; gap:12px; margin-top: auto; padding-top: 20px; margin-bottom: 0; flex-shrink: 0; }
+.btn-call { flex:1; background:linear-gradient(135deg, #00b259, #008a45); color:#fff; font-weight:800; padding:15px; border-radius:10px; text-align:center; text-decoration:none; display:block; font-size:16px; border:1px solid #00e676; transition:0.3s; }
+.btn-wa { flex:1; background:linear-gradient(135deg, #25D366, #128C7E); color:#fff; font-weight:800; padding:15px; border-radius:10px; text-align:center; text-decoration:none; display:block; font-size:16px; border:1px solid #4FCE5D; transition:0.3s; }
+
+/* ✅ INFO CARD AND LOOP CSS (Intact from original) */
+.it-profile { background: linear-gradient(135deg, rgba(247,201,72,0.04) 0%, rgba(247,201,72,0.12) 100%); border: 1px solid rgba(247,201,72,0.4); border-radius: 14px; padding: 25px; display: flex; flex-direction: column; justify-content: center; box-shadow: 0 5px 25px rgba(247,201,72,0.08); position: relative; overflow: hidden; transition: 0.3s; }
+.it-title { font-size: 18px; font-weight: 900; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px; display: flex; align-items: center; gap: 8px; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+.it-list { list-style:none; position: relative; z-index: 2; }
+.it-list li { font-size: 13.5px; color: rgba(255,255,255,0.9); margin-bottom: 10px; padding-left: 24px; position: relative; line-height: 1.5; font-weight: 500; }
+.it-list li::before { content:'✔'; position:absolute; left:0; color:var(--gold); font-size:13px; font-weight:900; }
+
+.it-profile { display: flex; flex-direction: column; background-color: rgba(255, 255, 255, 0.08) !important; } 
+@media (min-width: 992px) { .it-profile { flex-direction: row; align-items: stretch; gap: 30px; } .it-left-col { width: 55%; flex-shrink: 0; } .it-right-col { width: 45%; position: relative; display: flex; align-items: center; justify-content: center; background: transparent; border: none; overflow: hidden; } }
+@media (max-width: 991px) { .it-right-col { width: 100%; height: 250px; margin-top: 20px; position: relative; display: flex; align-items: center; justify-content: center; background: transparent; border: none; overflow: hidden; } }
+
+.kkt-loop-scene { position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; visibility: hidden; padding: 10px; text-align: center; transition: opacity 1s ease-in-out, visibility 1s ease-in-out, transform 1s cubic-bezier(0.4, 0, 0.2, 1); transform: scale(0.95); }
+.kkt-loop-scene.active { opacity: 1; visibility: visible; transform: scale(1); }
+.qr-box { background: #fff; padding: 10px; border-radius: 10px; margin-bottom: 10px; box-shadow: 0 0 20px rgba(0, 230, 118, 0.4); animation: pulseGlow 2s infinite; }
+.qr-box img { width: 120px; height: 120px; object-fit: contain; }
+.qr-text { font-size: 14px; font-weight: 800; color: var(--green); text-transform: uppercase; letter-spacing: 1px; text-shadow: 0 2px 4px rgba(0,0,0,0.8); }
+@keyframes pulseGlow { 0% { box-shadow: 0 0 10px rgba(0, 230, 118, 0.2); } 50% { box-shadow: 0 0 25px rgba(0, 230, 118, 0.6); } 100% { box-shadow: 0 0 10px rgba(0, 230, 118, 0.2); } }
+.globe-logo-box { perspective: 1000px; margin-bottom: 15px; display: flex; justify-content: center; }
+.globe-logo { width: 130px; height: 130px; object-fit: contain; animation: globeSpin 5s linear infinite; transform-style: preserve-3d; filter: none; background: transparent; border-radius: 0; }
+@keyframes globeSpin { from { transform: rotateY(0deg); } to { transform: rotateY(360deg); } }
+.holo-text { font-size: 15px; font-weight: 900; color: #fff; text-shadow: 0 0 10px var(--brand-new); }
+.holo-sub { font-size: 11px; color: rgba(255,255,255,0.7); }
+.stat-row { display: flex; flex-direction: column; gap: 15px; width: 100%; align-items: center; }
+.stat-item { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 8px; width: 80%; display: flex; align-items: center; justify-content: space-between; }
+.stat-num { font-size: 24px; font-weight: 900; color: var(--gold); }
+.stat-label { font-size: 12px; color: #fff; font-weight: 600; text-transform: uppercase; }
+.brands-title { font-size: 13px; font-weight: 800; color: rgba(255,255,255,0.6); text-transform: uppercase; margin-bottom: 20px; letter-spacing: 2px; text-align: center; width: 100%; }
+.brand-logo-img { max-width: 280px; max-height: 140px; object-fit: contain; margin: 0 auto; display: block; filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.6)); }
+.brand-animate { animation: brandSpinFadeImg 2.5s ease-in-out forwards; }
+@keyframes brandSpinFadeImg { 0% { opacity: 0; transform: perspective(400px) rotateX(90deg) scale(0.5); } 20% { opacity: 1; transform: perspective(400px) rotateX(0deg) scale(1.1); } 80% { opacity: 1; transform: perspective(400px) rotateX(0deg) scale(1); } 100% { opacity: 0; transform: perspective(400px) rotateX(-90deg) scale(0.8); } }
+
+/* ✅ FOOTER CSS (Intact from original) */
+.kkt-footer { background: rgba(10, 75, 168, 0.45); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 12px; padding: 25px 20px; text-align: center; margin-top: 20px; margin-bottom: 20px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); width: 100%; }
+.kf-badge { display: inline-block; border: 2px solid var(--gold); color: var(--gold); font-weight: 800; padding: 6px 18px; border-radius: 8px; font-size: 14px; letter-spacing: 2px; margin-bottom: 15px; transform: rotate(-3deg); background: rgba(0, 0, 0, 0.15); }
+.kf-name { font-size: 22px; font-weight: 800; color: #fff; margin-bottom: 4px; }
+.kf-sub { font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.9); margin-bottom: 20px; }
+.kf-contact { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; font-size: 13px; font-weight: 600; color: #fff; margin-bottom: 20px; }
+.kf-contact a { color: #fff; text-decoration: none; }
+.kf-meta { font-size: 11px; color: rgba(255,255,255,0.7); line-height: 1.6; }
+
+/* Lightbox Animation */
+@keyframes fadeInScale { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: scale(1); } }
+</style>
+</head>
+<body>
+<div class="particles" id="particles"></div>
+<div class="wrap">
+
+<!-- 👑 Brand Header -->
+<div class="brand-hdr">
+  <div class="bl">
+    <div class="av" title="Kamal Kant Tiwari">
+      <img id="kktLogo" class="kkt-logo-img" src="https://res.cloudinary.com/dje4iytsn/image/upload/v1782749801/new_bcavrg.png" alt="KKT Logo">
+    </div>
+    <div>
+      <div class="bn">Kamal Kant Tiwari</div>
+      <div class="bs">Pro-Level IT Solutions & Security</div>
+      <div class="mob-only-phone" style="display: none; margin-top: 6px; font-size: 13.5px;">
+        <span style="color:#00e676; margin-right:4px;">📞</span><a href="tel:+919920300531" style="color: #fff; text-decoration: none; font-weight: 800;">+91 9920 300 531</a>
+      </div>
+    </div>
+  </div>
+  <div class="br">
+    <div class="cr">📞 <a href="tel:+919920300531"><strong>+91 9920 300 531</strong></a></div>
+    <div class="qref"><div class="ql">Quote Ref</div><div class="qv">#KKT-DELL-TINY</div></div>
+  </div>
+</div>
+
+<!-- ======================================================= -->
+<!-- 🚀 DYNAMIC SETUP DASHBOARD (LEFT & RIGHT PANELS)        -->
+<!-- ======================================================= -->
+<div class="dashboard-top" id="dynamic-setup">
+  
+  <!-- 🔲 LEFT PANEL: Media, Pricing & Table -->
+  <div class="dash-left">
+    <div class="badge" id="leftBadge">🚀 Enterprise Refurbished</div>
+    
+    <!-- Main Image Viewer (Click to Zoom/Lightbox) -->
+    <div class="hero-slider-box" id="mainImgViewer" onclick="openMainLightbox()">
+      <img class="h-slide" id="primaryImg" src="" alt="Product">
+      
+    </div>
+
+    <!-- Small Thumbnails (Amazon Style) -->
+    <div class="kkt-thumb-row" id="kktThumbRow">
+      <!-- Thumbs JS se aayenge -->
+    </div>
+
+    <!-- Pricing Box -->
+    <div class="price-box" style="margin-top: 15px;">
+      <div style="font-size: 14px; color: var(--muted); margin-bottom: 5px; font-weight: 800; text-transform: uppercase;">Quotation Price</div>
+      <div class="price-row" style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px; flex-wrap: wrap;">
+        <span class="kkt-price" id="kktFinalPrice" style="font-size: 38px; font-weight: 900; color: #ff9800; text-shadow: 0 4px 15px rgba(0,0,0,0.5);">₹ 0.00</span>
+        <span id="kktTaxTag" style="font-size: 12px; background: rgba(255,152,0,0.15); border: 1px solid rgba(255,152,0,0.4); padding: 4px 10px; border-radius: 4px; color: #ff9800; font-weight: 800; letter-spacing: 0.5px;">(No GST / Final)</span>
+      </div>
+      
+      <!-- 🚀 Dynamic GST Breakdown Box (सिर्फ मॉनिटर्स के लिए दिखेगा) -->
+      <div id="kktGstBox" style="display: none; background:rgba(0,230,118,0.08); border:1px dashed #00e676; border-radius:8px; padding: 12px; margin-bottom: 15px;">
+          <div style="display:flex; justify-content:space-between; font-size: 12.5px; color: var(--muted); margin-bottom: 6px;">
+              <span>Basic Hardware Value:</span>
+              <span id="kktBasicPrice" style="color:#fff; font-weight:bold;">₹ 0.00</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; font-size: 12.5px; color: var(--muted);">
+              <span>Add 18% GST Amount:</span>
+              <span id="kktGstAmount" style="color:#00e676; font-weight:bold;">₹ 0.00</span>
+          </div>
+      </div>
+    </div>
+
+    <!-- Important Note -->
+    <div class="quotation-notice-box" style="background: rgba(255, 152, 0, 0.08); border-left: 4px solid #ff9800; border-radius: 6px; padding: 12px 15px; margin-bottom: 20px;">
+      <div style="font-size: 13px; color: #ff9800; font-weight: 900; margin-bottom: 6px; display: flex; align-items: center; gap: 5px;">📌 IMPORTANT NOTE</div>
+      <ul style="margin: 0; padding-left: 18px; color: rgba(255,255,255,0.9); font-size: 12px; font-style: italic; font-weight: bold; line-height: 1.5;">
+        <li style="margin-bottom: 4px;">All images used in this quotation are for <span style="color: #00b8d4;">reference purposes only</span>.</li>
+        <li>Actual refurbished physical condition may slightly vary.</li>
+      </ul>
+    </div>
+
+    <!-- Dynamic Configuration Table -->
+    <div class="specs-grid-table" style="border: 1px solid rgba(0,184,212,0.3); border-radius: 8px; background: rgba(0,0,0,0.2); padding: 15px;">
+      <div style="text-align: center; font-size: 12px; font-weight: 800; color: var(--brand-new); text-transform: uppercase; border-bottom: 1px solid rgba(0,184,212,0.3); padding-bottom: 10px; margin-bottom: 12px; letter-spacing: 1px;">Configuration Details</div>
+      <div id="dynamicConfigTable" style="display: grid; grid-template-columns: 1fr 1fr; row-gap: 12px;">
+        <!-- Config Table JS se aayega -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 🔲 RIGHT PANEL: Controls, Tabs & Badges -->
+  <div class="right-panel-wrapper"> <!-- 🚀 Naya Wrapper Start -->
+    <div class="dash-right">
+      
+      <!-- Dynamic Buttons (Switchers) -->
+      <div class="kkt-switch-btns">
+        <button class="k-btn active" onclick="loadProductData('i3')">Dell Tiny i3</button>
+        <button class="k-btn" onclick="loadProductData('i5')">Dell Tiny i5</button>        
+        <button class="k-btn" onclick="loadProductData('l22e')">Monitor 22"</button>
+        <button class="k-btn" onclick="loadProductData('l24e')">Monitor 24"</button>
+        <button class="k-btn" onclick="loadProductData('mount')">Mounting</button>
+      </div>
+
+      <!-- Title & Subtitle -->
+      <h1 class="pkg-title" id="rightTitle" style="margin-top: 10px;">Dell OptiPlex 3060 Micro</h1>
+      <div id="rightSubTitle" style="color: var(--muted); font-size: 14.5px; font-weight: 700; margin-bottom: 18px; letter-spacing: 0.5px;">i3 8th Gen | 16GB RAM | 512GB SSD</div>
+
+      <!-- 🚀 Trust Badges (Dynamic Single Line) -->
+      <div class="trust-badges">
+        <span class="t-badge">🛡️ <span id="wtyText">1 Year Carry-in Warranty</span></span>
+        <span class="t-badge">🛠️ Pro Installation Available</span>
+        <span class="t-badge" id="boxText">📦 Original Selected Box</span>
+      </div>
+
+      <!-- Tabs -->
+      <div class="kkt-tabs">
+        <button class="t-btn active" onclick="switchRightTab('featTab', this)">🌟 Top Features</button>
+        <button class="t-btn" onclick="switchRightTab('specTab', this)">⚙️ Tech Specs</button>
+      </div>
+
+      <!-- Tab Contents -->
+      <div id="featTab" class="r-tab-content active" style="flex-grow: 1;">
+        <ul class="feat-list" id="rightFeatList">
+          <!-- Features JS se aayenge -->
+        </ul>
+      </div>
+      
+      <div id="specTab" class="r-tab-content" style="display: none; flex-grow: 1;">
+        <div id="rightTechHtml" style="color:#fff; font-size:13.5px; line-height:1.7; font-weight:500;">
+          <!-- Tech Specs JS se aayenge -->
+        </div>
+      </div>
+      
+    </div> <!-- 👈 Yahan Right Side ka Dark Card khatam -->
+    
+    <!-- 🚀 Butons ab Dark Card ke bahar hain (Niche decent gap ke sath) -->
+    <div class="action-btns">
+      <a href="tel:+919920300531" class="btn-call">📞 Call to Book</a>
+      <a id="waLink" href="https://wa.me/919920300531" target="_blank" class="btn-wa">💬 WhatsApp Now</a>
+    </div>
+
+  </div> <!-- 👈 Yahan Naya Wrapper khatam -->
+</div> <!-- 👈 Yahan dashboard-top khatam -->
+<!-- ======================================================= -->
+
+
+<!-- ======================================================= -->
+<!-- ✅ ORIGINAL INFO CARD & LOOP LOGIC (Do not touch)       -->
+<!-- ======================================================= -->
+<div class="hw-info-card it-profile" style="margin-top: 10px; margin-bottom: 30px;">
+  
+  <div class="it-left-col">
+    <div class="it-title">💼 IT & Security Services by KKT</div>
+    <ul class="it-list">
+        <li><strong>Brand New & Refurbished:</strong> Laptops, Desktops, Monitor, Workstations & Printers & Many More...</li>
+        <li><strong>Custom Workstations:</strong> Heavy-duty builds for CA Offices, 3D Designing, DTP, Gaming PC, Also For Other Requirements.</li>
+        <li><strong>Enterprise Networking:</strong> LAN Setup & Architecture, Router Configurations.</li>
+        <li><strong>Server Management:</strong> OS Installations, Tally.Prime & Software Setups.</li>
+        <li><strong>Corporate IT Support:</strong> Complete IT Hardware Setup & AMC Services.</li>
+        <li><strong>Hardware Repairing:</strong> All Types Of Repairing of Desktop & Laptops Motherboard, Screen Replacement.</li>
+    </ul>
+  </div>
+
+  <div class="it-right-col">
+    <div class="kkt-loop-scene active" id="scene-qr">
+      <div class="qr-box">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=BEGIN%3AVCARD%0AVERSION%3A3.0%0AN%3ATiwari%3BKamal+Kant%0AORG%3AKKT+IT+Services%0ATEL%3BTYPE%3DWORK%2CMSG%3A%2B919920300531%0AURL%3Ahttps%3A%2F%2Fwa.me%2F919920300531%0AEND%3AVCARD" alt="Scan to Save">
+      </div>
+      <div class="qr-text">Scan To Save & Chat 🚀</div>
+    </div>
+
+    <div class="kkt-loop-scene" id="scene-tech">
+      <div class="globe-logo-box">
+        <img class="globe-logo" src="https://res.cloudinary.com/dje4iytsn/image/upload/v1782749801/new_bcavrg.png" alt="KKT Logo 3D">
+      </div>
+      <div class="holo-text">PRO HARDWARE SETUP</div>
+      <div class="holo-sub">Workstations • Servers • Networking</div>
+    </div>
+
+    <div class="kkt-loop-scene" id="scene-stats">
+      <div class="stat-row">
+        <div class="stat-item"><span class="stat-num">500+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-item"><span class="stat-num">100%</span><span class="stat-label">Genuine</span></div>
+        <div class="stat-item"><span class="stat-num">24/7</span><span class="stat-label">Support</span></div>
+      </div>
+    </div>
+
+    <div class="kkt-loop-scene" id="scene-brands">
+      <div class="brands-title">IT Solutions & Security Systems Integrator</div>
+      <img id="dynamic-brand-img" class="brand-logo-img" src="" alt="Brand Logo">
+    </div>
+  </div>
+</div>
+
+<!-- ======================================================= -->
+<!-- ✅ ORIGINAL FOOTER (Do not touch)                       -->
+<!-- ======================================================= -->
+<div class="kkt-footer">
+    <div class="kf-badge">QUOTATION</div>
+    <div class="kf-name">Kamal Kant Tiwari</div>
+    <div class="kf-sub">High-Performance IT Workstations & Server Setup</div>
+    <div class="kf-contact">
+      <div><span style="color:#f50057; margin-right:5px;">📞</span> <a href="tel:+919920300531">+91 9920 300 531</a></div>
+      <div><span style="color:#fff; margin-right:5px;">✉️</span> <a href="mailto:supportkamal@gmail.com">supportkamal@gmail.com</a></div>
+      <div><span style="color:#ff1744; margin-right:5px;">📍</span> Malad West, Mumbai – 400064 IN Maharashtra, India</div>
+    </div>
+    <div class="kf-meta">
+      Quotation Ref: #KKT-DELL-TINY | Prices mentioned are final net prices based on current market standards.<br>
+      © 2026 Kamal Kant Tiwari — All rights reserved.
+    </div>
+</div>
+
+</div>
+
+<!-- ======================================================= -->
+<!-- ⚙️ FULL JAVASCRIPT LOGIC                                 -->
+<!-- ======================================================= -->
+<script>
+// ✅ Background Particles
+const pc = document.getElementById('particles');
+for(let i=0; i<18; i++){
+  const p = document.createElement('div');
+  p.className = 'particle';
+  p.style.cssText = `left:${Math.random()*100}%;width:${2+Math.random()*4}px;height:${2+Math.random()*4}px;animation-duration:${9+Math.random()*12}s;animation-delay:${Math.random()*12}s;opacity:${.12+Math.random()*.25}`;
+  if(pc) pc.appendChild(p);
+}
+
+// 🚀 ORIGINAL INFO CARD LOOP LOGIC
+const scenes = ["scene-tech", "scene-brands", "scene-qr", "scene-stats"];
+let currentScene = 0;
+const totalLogos = 54; 
+const baseUrl = "https://res.cloudinary.com/dje4iytsn/image/upload/logo-"; 
+const imageExtension = ".png";
+let brandIdx = 1;
+let brandTimer;
+const brandImgElement = document.getElementById("dynamic-brand-img");
+
+function startBrandCycle() {
+    if(brandTimer) clearInterval(brandTimer);
+    brandIdx = 1; 
+    const showNextBrand = () => {
+        if (brandIdx > totalLogos) brandIdx = 1; 
+        brandImgElement.classList.remove("brand-animate");
+        void brandImgElement.offsetWidth;
+        brandImgElement.src = baseUrl + brandIdx + imageExtension;
+        brandImgElement.classList.add("brand-animate");
+        brandIdx++;
+    };
+    showNextBrand();
+    brandTimer = setInterval(showNextBrand, 2000); 
+}
+
+function switchScene() {
+    scenes.forEach(sceneId => document.getElementById(sceneId).classList.remove("active"));
+    let nextSceneId = scenes[currentScene];
+    document.getElementById(nextSceneId).classList.add("active");
+    let nextDelay = 6000; 
+    if(nextSceneId === "scene-brands") {
+        startBrandCycle();
+        nextDelay = totalLogos * 2000; 
+    } else {
+        if(brandTimer) clearInterval(brandTimer); 
+    }
+    currentScene = (currentScene + 1) % scenes.length;
+    setTimeout(switchScene, nextDelay);
+}
+document.addEventListener("DOMContentLoaded", switchScene);
+
+// ========================================================= //
+// 🚀 NEW DYNAMIC QUOTATION LOGIC (Dell Tiny & Lenovo)       //
+// ========================================================= //
+
+const kktProducts = {
+  "i3": {
+    title: "Dell OptiPlex 3060 Micro", sub: "i3 8th Gen | 16GB RAM | 512GB SSD",
+    badge: "🚀 Enterprise Refurbished", price: "₹ 26,000.00", taxTag: "(No GST / Final Price)",
+    warranty: "1 Year Carry-in to Shop", boxType: "Refurbished Safe Packaging",
+    imgs: [
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596950/3060_5.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596944/3060_8.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596948/3060_4.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596947/3060_3.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596946/3060_2.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596945/3060_9.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596943/3060_6.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596944/3060_1.png"
+
+    ],
+    features: [
+      "<strong>Ultra-Compact Micro Form Factor:</strong> डेस्क पर बिल्कुल ज़ीरो स्पेस घेरता है, इसे आप मॉनिटर के पीछे या डेस्क के नीचे आसानी से छिपा सकते हैं।",
+      "<strong>Intel Core i3 8th Gen:</strong> ऑफिस एडमिन, बिलिंग, Tally और MS Office के डेली टास्क्स के लिए एकदम स्मूथ और रिलायबल परफॉरमेंस।",
+      "<strong>Massive 16GB DDR4 RAM:</strong> मल्टीटास्किंग की फुल पावर—एक साथ 20+ क्रोम टैब्स और कई सॉफ्टवेयर बिना किसी सिस्टम हैंग के चलाएं।",
+      "<strong>Lightning Fast 512GB SSD:</strong> पुराने हार्ड डिस्क (HDD) से 10 गुना ज़्यादा तेज़, पीसी सिर्फ 10 सेकंड में ऑन होकर काम के लिए रेडी हो जाता है।",
+      "<strong>Inbuilt Wi-Fi Connectivity:</strong> वायरलेस इंटरनेट का सपोर्ट, यानी लैन (LAN) केबल खींचने या अलग से डोंगल लगाने की कोई झंझट नहीं।",
+      "<strong>Commercial Grade Durability:</strong> डेल की 'OptiPlex' सीरीज़ ख़ास कॉर्पोरेट और एंटरप्राइज़ के लिए बनी है, जो 24/7 लगातार चलने पर भी खराब नहीं होती।",
+      "<strong>Whisper-Quiet Operation:</strong> फुल लोड पर भी सिस्टम एकदम साइलेंट रहता है, कोई परेशान करने वाली पंखे की आवाज़ नहीं।",
+      "<strong>Multi-Display Support:</strong> इसमें डिस्प्ले पोर्ट (DP) और HDMI दोनों हैं, जिससे आप एक साथ दो मॉनिटर्स कनेक्ट करके अपनी प्रोडक्टिविटी डबल कर सकते हैं।",
+      "<strong>Energy Efficient (Low Power):</strong> बड़े CPU के मुकाबले यह 70% तक कम बिजली खाता है, जिससे आपके ऑफिस का इलेक्ट्रिसिटी बिल बहुत बचता है।",
+      "<strong>Tool-less Chassis Design:</strong> अगर कभी सर्विसिंग या रैम अपग्रेड करनी हो, तो बिना स्क्रू-ड्राइवर के कैबिनेट आसानी से खुल जाता है।",
+      "<strong>Advanced Thermal Management:</strong> डेल का पेटेंटेड कूलिंग सिस्टम जो इतनी छोटी सी जगह में भी हीटिंग को बिल्कुल कंट्रोल में रखता है।",
+      "<strong>Rich I/O Port Selection:</strong> इतने छोटे साइज़ में भी 6 USB पोर्ट्स दिए गए हैं, ताकि प्रिंटर, माउस, कीबोर्ड, और स्कैनर सब एक साथ कनेक्ट हो सकें।",
+      "<strong>Secure TPM 2.0 Module:</strong> हार्डवेयर लेवल एन्क्रिप्शन जो आपके ज़रूरी ऑफिस डेटा और Tally फाइल्स को हैकर्स से सुरक्षित रखता है।",
+      "<strong>Premium Refurbished (A-Grade):</strong> हमारी तरफ से बारीकी से टेस्ट किया हुआ ए-ग्रेड कंडीशन सिस्टम, जो दिखने और चलने में एकदम नए जैसा है।",
+      "<strong>Plug & Play Ready:</strong> आपको कुछ सेटअप नहीं करना है, पावर केबल लगाओ, बटन दबाओ और अपना काम शुरू करो।"
+    ],
+    config: [
+      // SYSTEM OVERVIEW
+      {k: "Manufacturer", v: "Dell Technologies"},
+      {k: "Product Line", v: "OptiPlex Commercial Desktop"},
+      {k: "Model Number", v: "OptiPlex 3060"},
+      {k: "Form Factor", v: "Micro Form Factor (MFF)"},
+      {k: "Target Market", v: "Enterprise & Professional Office"},
+      {k: "Condition", v: "Premium Refurbished (A-Grade)"},
+      // PROCESSOR (CPU)
+      {k: "CPU Brand", v: "Intel® Core™"},
+      {k: "CPU Model", v: "i3-8100T"},
+      {k: "Generation", v: "8th Generation (Coffee Lake)"},
+      {k: "Total Cores", v: "4 Physical Cores"},
+      {k: "Total Threads", v: "4 Threads"},
+      {k: "Base Frequency", v: "3.10 GHz"},
+      {k: "L3 Smart Cache", v: "6 MB Intel® Smart Cache"},
+      {k: "Bus Speed", v: "8 GT/s"},
+      {k: "Lithography", v: "14 nm"},
+      {k: "Thermal Design Power (TDP)", v: "35 Watts (Ultra Low Power)"},
+      {k: "CPU Socket", v: "FCLGA1151"},
+      {k: "Intel Virtualization", v: "Supported (VT-x, VT-d)"},
+      // MEMORY (RAM)
+      {k: "Installed RAM", v: "16 GB"},
+      {k: "RAM Technology", v: "DDR4 Non-ECC Unbuffered"},
+      {k: "RAM Speed", v: "2666 MHz (Operates at 2400MHz)"},
+      {k: "Form Factor (RAM)", v: "SO-DIMM (Laptop Style)"},
+      {k: "Total Slots", v: "2x SO-DIMM Slots"},
+      {k: "Channel Architecture", v: "Dual-Channel Capable"},
+      {k: "Max RAM Supported", v: "Up to 32 GB"},
+      // STORAGE (SSD & HDD)
+      {k: "Installed Storage", v: "512 GB Solid State Drive"},
+      {k: "SSD Form Factor", v: "M.2 2280"},
+      {k: "SSD Interface", v: "PCIe Gen3 x4 NVMe"},
+      {k: "Secondary Storage Support", v: "1x 2.5-inch SATA HDD/SSD Bay (Empty)"},
+      {k: "SATA Speed", v: "SATA 3.0 (6.0 Gb/s)"},
+      {k: "SMART Support", v: "Yes (Self-Monitoring)"},
+      // GRAPHICS (GPU)
+      {k: "Integrated Graphics", v: "Intel® UHD Graphics 630"},
+      {k: "Graphics Base Freq.", v: "350 MHz"},
+      {k: "Graphics Max Dynamic Freq.", v: "1.10 GHz"},
+      {k: "Video Memory", v: "Shared System Memory"},
+      {k: "Max Resolution (DP)", v: "4096 x 2304 @ 60Hz"},
+      {k: "Max Resolution (HDMI)", v: "4096 x 2160 @ 30Hz"},
+      {k: "DirectX Support", v: "DirectX 12"},
+      {k: "OpenGL Support", v: "OpenGL 4.5"},
+      {k: "Multi-Display", v: "Supports up to 2 Displays natively"},
+      // MOTHERBOARD & CHIPSET
+      {k: "Chipset", v: "Intel H370 Chipset"},
+      {k: "BIOS Type", v: "Dell Custom UEFI BIOS"},
+      {k: "RTC Battery", v: "CR2032 Lithium Coin Cell"},
+      // NETWORKING
+      {k: "Ethernet LAN", v: "Realtek RTL8111HSD-CG (Gigabit)"},
+      {k: "LAN Speed", v: "10/100/1000 Mbps"},
+      {k: "Wake on LAN (WoL)", v: "Supported"},
+      {k: "PXE Boot", v: "Supported"},
+      {k: "Wireless (Wi-Fi)", v: "Inbuilt Dual Band Wi-Fi (802.11ac)"},
+      {k: "Bluetooth", v: "Bluetooth 4.1 / 4.2"},
+      {k: "Antenna Type", v: "Internal (No external wires)"},
+      // AUDIO
+      {k: "Audio Controller", v: "Realtek ALC3234 High Definition"},
+      {k: "Internal Speaker", v: "Yes (2W Mono Speaker inside)"},
+      // FRONT I/O PORTS
+      {k: "Front USB", v: "2x USB 3.1 Gen 1 Type-A"},
+      {k: "Front Audio (Combo)", v: "1x Universal Audio Jack"},
+      {k: "Front Audio (Line-out)", v: "1x Line-out (Retaskable)"},
+      {k: "Power Button", v: "Yes (with LED indicator)"},
+      // REAR I/O PORTS
+      {k: "Rear USB 3.1", v: "2x USB 3.1 Gen 1 Type-A"},
+      {k: "Rear USB 2.0", v: "2x USB 2.0 Type-A (1 with SmartPower On)"},
+      {k: "Network Port", v: "1x RJ-45 Gigabit Ethernet"},
+      {k: "DisplayPort", v: "1x DisplayPort 1.2"},
+      {k: "HDMI Port", v: "1x HDMI 1.4"},
+      {k: "Power Input", v: "DC-in (4.5mm barrel)"},
+      {k: "Security Lock", v: "1x Kensington Lock Slot"},
+      // POWER SUPPLY
+      {k: "Power Adapter", v: "Dell 65W AC Adapter"},
+      {k: "Input Voltage", v: "100 VAC to 240 VAC"},
+      {k: "Input Frequency", v: "50 Hz to 60 Hz"},
+      {k: "Output Voltage", v: "19.5 VDC, 3.34 A"},
+      {k: "Energy Efficiency", v: "87% Average Efficiency"},
+      // SECURITY
+      {k: "Hardware Security", v: "Trusted Platform Module (TPM) 2.0"},
+      {k: "Chassis Intrusion", v: "Supported (Switch inside)"},
+      {k: "BIOS Security", v: "Admin & System Password Support"},
+      {k: "Computrace", v: "Supported via BIOS"},
+      // PHYSICAL DIMENSIONS
+      {k: "Height", v: "18.2 cm (7.2 inches)"},
+      {k: "Width", v: "3.6 cm (1.4 inches)"},
+      {k: "Depth", v: "17.8 cm (7.0 inches)"},
+      {k: "System Weight", v: "1.18 kg (2.6 lbs)"},
+      {k: "Volume", v: "1.2 Liters"},
+      {k: "Chassis Material", v: "Heavy-duty SGCC Steel"},
+      // ENVIRONMENTAL
+      {k: "Operating Temp", v: "0°C to 35°C (32°F to 95°F)"},
+      {k: "Storage Temp", v: "-40°C to 65°C (-40°F to 149°F)"},
+      {k: "Operating Humidity", v: "10% to 90% (non-condensing)"},
+      {k: "Energy Certifications", v: "ENERGY STAR 7.0, EPEAT Registered"},
+      {k: "RoHS Compliance", v: "Yes"}
+    ]
+  },
+  "i5": {
+    title: "Dell OptiPlex 3060 Micro", sub: "i5 8th Gen | 16GB RAM | 512GB SSD",
+    badge: "⚡ Power Pro Refurbished", price: "₹ 31,500.00", taxTag: "(No GST / Final Price)",
+    warranty: "1 Year Carry-in to Shop", boxType: "Refurbished Safe Packaging",
+    imgs: [
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596950/3060_5.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596944/3060_8.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596948/3060_4.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596947/3060_3.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596946/3060_2.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596945/3060_9.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596943/3060_6.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783596944/3060_1.png"
+    ],
+    features: [
+      "<strong>High-Performance i5 Processor:</strong> 8th Gen i5 प्रोसेसर जो हैवी एक्सेल फाइल्स, डेटाबेस मैनेजमेंट और बेसिक ग्राफ़िक डिज़ाइनिंग को चुटकियों में संभालता है।",
+      "<strong>Intel Turbo Boost Technology:</strong> जब सिस्टम पर अचानक भारी लोड पड़ता है, तो प्रोसेसर अपनी क्लॉक स्पीड खुद-ब-खुद बढ़ाकर परफॉरमेंस को बूस्ट कर देता है।",
+      "<strong>Ultra-Compact Micro Form Factor:</strong> डेस्क पर बिल्कुल ज़ीरो स्पेस घेरता है, इसे आप मॉनिटर के पीछे या डेस्क के नीचे आसानी से छिपा सकते हैं।",
+      "<strong>Massive 16GB DDR4 RAM:</strong> हैवी मल्टीटास्किंग की फुल पावर—Chrome, Tally, Excel और PDF सब एक साथ बिना किसी लैग के चलाएं।",
+      "<strong>Lightning Fast 512GB SSD:</strong> डेटा को सेव और लोड करने की स्पीड हार्ड डिस्क से 10 गुना ज़्यादा है, सिस्टम तुरंत बूट होता है।",
+      "<strong>Inbuilt Wi-Fi & Bluetooth:</strong> इंटरनेट और वायरलेस डिवाइस (ब्लूटूथ स्पीकर/हेडफोन) কানেক্ট करने के लिए इन-बिल्ट वाईफाई और ब्लूटूथ का सपोर्ट।",
+      "<strong>Enterprise Durability:</strong> डेल की 'OptiPlex' सीरीज़ ख़ास कॉर्पोरेट के लिए बनी है, जो 24/7 बिना थके और बिना रुके लगातार काम कर सकती है।",
+      "<strong>Dual Monitor Ready:</strong> डिस्प्ले पोर्ट (DP) और HDMI के ज़रिए आप एक ही समय में दो स्क्रीन्स यूज़ करके अपना वर्कफ़्लो फ़ास्ट कर सकते हैं।",
+      "<strong>Whisper-Quiet Cooling:</strong> हेवी लोड के दौरान भी सिस्टम का पंखा बिल्कुल शोर नहीं करता, जिससे ऑफिस का माहौल शांत बना रहता है।",
+      "<strong>6x High-Speed USB Ports:</strong> ढेर सारे पोर्ट्स ताकि आप अपने सारे एक्सेसरीज़ (माउस, कीबोर्ड, बायोमेट्रिक, वेबकैम) एक साथ लगा सकें।",
+      "<strong>Hardware Level Security (TPM 2.0):</strong> आपका बिज़नेस डेटा, पासवर्ड्स और बैंकिंग डिटेल्स पूरी तरह एन्क्रिप्टेड और सेफ रहते हैं।",
+      "<strong>Energy Efficient Design:</strong> एक आम टावर पीसी के मुकाबले यह बहुत कम बिजली खाता है, जिससे लंबे समय में हज़ारों रुपये की बिजली बचती है।",
+      "<strong>Tool-less Chassis Maintenance:</strong> पीसी खोलने या अंदर सफाई करने के लिए किसी औज़ार (Tool) की ज़रूरत नहीं, कैबिनेट क्लिप सिस्टम पर खुलता है।",
+      "<strong>Premium Refurbished (A-Grade):</strong> हर एक पार्ट को कंपनी लेवल पर स्ट्रेस-टेस्ट किया गया है, यह आपको एक नए पीसी जैसी ही परफॉरमेंस देगा।",
+      "<strong>VESA Mount Compatible:</strong> इसे आप एक छोटे ब्रैकेट की मदद से किसी भी मॉनिटर के बिल्कुल पीछे टांग सकते हैं।"
+    ],
+    config: [
+      // SYSTEM OVERVIEW
+      {k: "Manufacturer", v: "Dell Technologies"},
+      {k: "Product Line", v: "OptiPlex Commercial Desktop"},
+      {k: "Model Number", v: "OptiPlex 3060"},
+      {k: "Form Factor", v: "Micro Form Factor (MFF)"},
+      {k: "Target Market", v: "Enterprise & Professional Office"},
+      {k: "Condition", v: "Premium Refurbished (A-Grade)"},
+      // PROCESSOR (CPU)
+      {k: "CPU Brand", v: "Intel® Core™"},
+      {k: "CPU Model", v: "i5-8500T"},
+      {k: "Generation", v: "8th Generation (Coffee Lake)"},
+      {k: "Total Cores", v: "6 Physical Cores (Hexa-Core)"},
+      {k: "Total Threads", v: "6 Threads"},
+      {k: "Base Frequency", v: "2.10 GHz"},
+      {k: "Turbo Boost Frequency", v: "Up to 3.50 GHz (Intel Turbo Boost 2.0)"},
+      {k: "L3 Smart Cache", v: "9 MB Intel® Smart Cache"},
+      {k: "Bus Speed", v: "8 GT/s"},
+      {k: "Lithography", v: "14 nm"},
+      {k: "Thermal Design Power (TDP)", v: "35 Watts (Ultra Low Power)"},
+      {k: "CPU Socket", v: "FCLGA1151"},
+      {k: "Intel vPro Technology", v: "Supported (Business Class Mgmt)"},
+      {k: "Intel Virtualization", v: "Supported (VT-x, VT-d)"},
+      // MEMORY (RAM)
+      {k: "Installed RAM", v: "16 GB"},
+      {k: "RAM Technology", v: "DDR4 Non-ECC Unbuffered"},
+      {k: "RAM Speed", v: "2666 MHz"},
+      {k: "Form Factor (RAM)", v: "SO-DIMM (Laptop Style)"},
+      {k: "Total Slots", v: "2x SO-DIMM Slots"},
+      {k: "Channel Architecture", v: "Dual-Channel Capable"},
+      {k: "Max RAM Supported", v: "Up to 32 GB"},
+      // STORAGE (SSD & HDD)
+      {k: "Installed Storage", v: "512 GB Solid State Drive"},
+      {k: "SSD Form Factor", v: "M.2 2280"},
+      {k: "SSD Interface", v: "PCIe Gen3 x4 NVMe"},
+      {k: "Secondary Storage Support", v: "1x 2.5-inch SATA HDD/SSD Bay (Empty)"},
+      {k: "SATA Speed", v: "SATA 3.0 (6.0 Gb/s)"},
+      {k: "SMART Support", v: "Yes (Self-Monitoring)"},
+      {k: "Intel Optane Memory", v: "Supported via M.2 slot"},
+      // GRAPHICS (GPU)
+      {k: "Integrated Graphics", v: "Intel® UHD Graphics 630"},
+      {k: "Graphics Base Freq.", v: "350 MHz"},
+      {k: "Graphics Max Dynamic Freq.", v: "1.10 GHz"},
+      {k: "Execution Units (EU)", v: "24 EUs"},
+      {k: "Video Memory", v: "Shared System Memory"},
+      {k: "Max Resolution (DP)", v: "4096 x 2304 @ 60Hz"},
+      {k: "Max Resolution (HDMI)", v: "4096 x 2160 @ 30Hz"},
+      {k: "DirectX Support", v: "DirectX 12"},
+      {k: "OpenGL Support", v: "OpenGL 4.5"},
+      {k: "Multi-Display", v: "Supports up to 2 Displays natively"},
+      // MOTHERBOARD & CHIPSET
+      {k: "Chipset", v: "Intel H370 Chipset"},
+      {k: "BIOS Type", v: "Dell Custom UEFI BIOS"},
+      {k: "RTC Battery", v: "CR2032 Lithium Coin Cell"},
+      // NETWORKING
+      {k: "Ethernet LAN", v: "Realtek RTL8111HSD-CG (Gigabit)"},
+      {k: "LAN Speed", v: "10/100/1000 Mbps"},
+      {k: "Wake on LAN (WoL)", v: "Supported"},
+      {k: "PXE Boot", v: "Supported"},
+      {k: "Wireless (Wi-Fi)", v: "Inbuilt Dual Band Wi-Fi (802.11ac)"},
+      {k: "Bluetooth", v: "Bluetooth 4.1 / 4.2"},
+      {k: "Antenna Type", v: "Internal (No external wires)"},
+      // AUDIO
+      {k: "Audio Controller", v: "Realtek ALC3234 High Definition"},
+      {k: "Internal Speaker", v: "Yes (2W Mono Speaker inside)"},
+      // FRONT I/O PORTS
+      {k: "Front USB", v: "2x USB 3.1 Gen 1 Type-A"},
+      {k: "Front Audio (Combo)", v: "1x Universal Audio Jack"},
+      {k: "Front Audio (Line-out)", v: "1x Line-out (Retaskable)"},
+      {k: "Power Button", v: "Yes (with LED indicator)"},
+      // REAR I/O PORTS
+      {k: "Rear USB 3.1", v: "2x USB 3.1 Gen 1 Type-A"},
+      {k: "Rear USB 2.0", v: "2x USB 2.0 Type-A (1 with SmartPower On)"},
+      {k: "Network Port", v: "1x RJ-45 Gigabit Ethernet"},
+      {k: "DisplayPort", v: "1x DisplayPort 1.2"},
+      {k: "HDMI Port", v: "1x HDMI 1.4"},
+      {k: "Power Input", v: "DC-in (4.5mm barrel)"},
+      {k: "Security Lock", v: "1x Kensington Lock Slot"},
+      {k: "Padlock Ring", v: "1x Standard Padlock Ring"},
+      // POWER SUPPLY
+      {k: "Power Adapter", v: "Dell 65W AC Adapter"},
+      {k: "Input Voltage", v: "100 VAC to 240 VAC"},
+      {k: "Input Frequency", v: "50 Hz to 60 Hz"},
+      {k: "Output Voltage", v: "19.5 VDC, 3.34 A"},
+      {k: "Energy Efficiency", v: "87% Average Efficiency"},
+      // SECURITY
+      {k: "Hardware Security", v: "Trusted Platform Module (TPM) 2.0"},
+      {k: "Chassis Intrusion", v: "Supported (Switch inside)"},
+      {k: "BIOS Security", v: "Admin & System Password Support"},
+      {k: "Computrace", v: "Supported via BIOS"},
+      // PHYSICAL DIMENSIONS
+      {k: "Height", v: "18.2 cm (7.2 inches)"},
+      {k: "Width", v: "3.6 cm (1.4 inches)"},
+      {k: "Depth", v: "17.8 cm (7.0 inches)"},
+      {k: "System Weight", v: "1.18 kg (2.6 lbs)"},
+      {k: "Volume", v: "1.2 Liters"},
+      {k: "Chassis Material", v: "Heavy-duty SGCC Steel"},
+      // ENVIRONMENTAL & CERTIFICATIONS
+      {k: "Operating Temp", v: "0°C to 35°C (32°F to 95°F)"},
+      {k: "Storage Temp", v: "-40°C to 65°C (-40°F to 149°F)"},
+      {k: "Operating Humidity", v: "10% to 90% (non-condensing)"},
+      {k: "Energy Certifications", v: "ENERGY STAR 7.0, EPEAT Registered"},
+      {k: "RoHS Compliance", v: "Yes"}
+    ]
+  },
+  "mount": {
+    title: "Dell VESA Mounting Bracket", sub: "For Dell OptiPlex Micro Series",
+    badge: "🔩 Setup Accessory", price: "₹ 850.00", taxTag: "(Extra Charge / No GST)",
+    warranty: "Lifetime Build Guarantee", boxType: "Original Accessory",
+    imgs: [
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783598434/718mpwq4yAL._AC_SL1500_.jpg",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783598390/715nMQf5-uL._AC_SL1500_.jpg",      
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783598350/513bJBD3WOL._AC_.jpg",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783598353/71ZKR7YTENL._AC_SL1500_.jpg"
+
+    ],
+    features: [
+      "<strong>Zero Footprint Setup:</strong> अपने Dell Tiny PC को मॉनिटर के बिल्कुल पीछे लगा लें, डेस्क एकदम साफ़ और प्रीमियम दिखेगा।",
+      "<strong>Perfect Fit for Micro Series:</strong> Dell 3060 Micro के लिए कस्टम डिज़ाइन किया गया है, इसके स्क्रू होल्स 100% एक्यूरेट हैं।",
+      "<strong>Clean Cable Management:</strong> पीसी पीछे होने से तारों का जाल नज़र नहीं आता, जिससे पूरा सेटअप बहुत प्रोफेशनल लगता है।",
+      "<strong>High-Grade Steel Build:</strong> सॉलिड स्टील से बना है जो पीसी के वज़न को सालों तक बिना झुके मज़बूती से पकड़े रखता है।",
+      "<strong>Anti-Scratch Coating:</strong> मॉनिटर और पीसी को स्क्रैच से बचाने के लिए ब्रैकेट पर ख़ास कोटिंग की गई है।"
+    ],
+    config: [
+      {k: "Accessory Type", v: "VESA Mount Bracket"},
+      {k: "Compatibility", v: "Dell OptiPlex Micro / Tiny PC"},
+      {k: "VESA Standard", v: "75x75mm & 100x100mm"},
+      {k: "Material", v: "Heavy-Duty Industrial Steel"},
+      {k: "Coating", v: "Anti-Rust Powder Coated Black"},
+      {k: "Installation", v: "Directly Behind Monitor"},
+      {k: "Cable Management", v: "Integrated Routing Cutouts"},
+      {k: "Hardware Included", v: "All Mounting Screws Provided"},
+      {k: "Durability", v: "Lifetime Structural Guarantee"},
+      {k: "Box Contents", v: "Bracket, Screws, Quick Guide"}
+    ]
+  },
+  "l22e": {
+    title: "Lenovo L22e-40 Monitor", sub: "21.5-inch | FHD VA Panel | 75Hz",
+    badge: "📺 Brand New Box Pack", price: "₹ 8,200.00", taxTag: "(Price with 18% GST)",
+    warranty: "3 Years Brand Warranty", boxType: "Original Sealed Box",
+    imgs: [
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1782358154/6_zmtnsh.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783585359/1_d7hk4c.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783585358/2_yiwqmg.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783585358/3_iqnfpc.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783585358/4_uz6ats.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783585358/5_nnjvat.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783585359/7_brpraf.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1782358154/8_fyntdn.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1782358155/13_uzz7vl.jpg",      
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1782358154/9_n8gdsx.jpg",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1782358155/10_ngoapg.jpg",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1782358154/11_h3wxae.jpg",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1782359540/12_ufcd2b.jpg"
+    ],
+    features: [
+      "<strong>21.5-Inch Crisp FHD Display:</strong> 1920x1080 पिक्सल रेज़ोल्यूशन जो टेक्स्ट, एक्सेल शीट और इमेजेस को एकदम शार्प और क्लियर दिखाता है।",
+      "<strong>3-Side NearEdgeless Design:</strong> मॉनिटर के तीन तरफ के बॉर्डर्स (Bezels) इतने पतले हैं कि स्क्रीन बहुत बड़ी और मॉडर्न लगती है।",
+      "<strong>Premium VA Panel Technology:</strong> गहरे काले रंग (Deep Blacks) और शानदार कंट्रास्ट रेश्यो देता है, जो मूवी देखने और ऑफिस वर्क दोनों के लिए बेस्ट है।",
+      "<strong>75Hz Smooth Refresh Rate:</strong> नॉर्मल 60Hz मॉनिटर के मुकाबले इसमें माउस का मूवमेंट, स्क्रॉलिंग और वीडियो प्लेबैक काफी ज्यादा स्मूथ फील होता है।",
+      "<strong>AMD FreeSync Support:</strong> स्क्रीन पर इमेजेस को फटने (Screen Tearing) से रोकता है, जिससे ग्राफिक्स बिल्कुल फ्लूइड और स्टेबल दिखते हैं।",
+      "<strong>Natural Low Blue Light:</strong> हार्डवेयर लेवल पर नीली रोशनी (Blue Light) को कम करता है, ताकि लगातार 8-10 घंटे काम करने पर भी आँखों में जलन न हो।",
+      "<strong>Anti-Glare (Matte) Coating:</strong> स्क्रीन पर रिफ्लेक्शन नहीं पड़ता, यानी आप खिड़की या ट्यूबलाइट के ठीक नीचे बैठकर भी आराम से काम कर सकते हैं।",
+      "<strong>Ultra-Slim Head Profile:</strong> मॉनिटर की मोटाई बहुत कम है, जिससे यह आपके डेस्कटॉप सेटअप को एक बेहद स्लीक और एस्थेटिक लुक देता है।",
+      "<strong>Smart Cable Management:</strong> इसके स्टैंड के अंदर ही केबल्स को छुपाने का रास्ता है, ताकि आपके डेस्क पर तारों का कोई जंजाल न दिखे।",
+      "<strong>Integrated Mobile Phone Stand:</strong> मॉनिटर के बेस (Stand) में एक ख़ास खांचा बना है, जहाँ आप अपना स्मार्टफोन टिका कर रख सकते हैं।",
+      "<strong>178° Ultra-Wide Viewing Angle:</strong> आप स्क्रीन को साइड से, ऊपर से या नीचे से देखें, कलर्स और ब्राइटनेस बिल्कुल भी खराब या फीके नहीं होते।",
+      "<strong>HDMI & VGA Port Connectivity:</strong> नए और पुराने दोनों तरह के पीसी या लैपटॉप से आसानी से कनेक्ट करने के लिए दोनों ज़रूरी पोर्ट्स मौजूद हैं।",
+      "<strong>Lenovo Artery Software:</strong> इस ख़ास सॉफ्टवेयर की मदद से आप बिना बटन छुए, सीधे माउस से मॉनिटर की ब्राइटनेस और डिस्प्ले सेटिंग चेंज कर सकते हैं।",
+      "<strong>Energy Star Certified:</strong> बिजली की बहुत कम खपत करता है, जो इसे लॉन्ग-टर्म बिज़नेस यूज़ के लिए एक बेहतरीन इको-फ्रेंडली चॉइस बनाता है।",
+      "<strong>3 Years On-Site Warranty:</strong> लेनोवो की तरफ से पूरे 3 साल की वारंटी, कोई दिक्कत आने पर कंपनी का इंजीनियर आपके घर/ऑफिस आकर रिपेयर करेगा।"
+    ],
+    features: [
+      "<strong>Large 24-Inch Working Canvas:</strong> 23.8 इंच की बड़ी स्क्रीन, जिस पर एक साथ दो सॉफ्टवेयर या एक्सेल की लंबी शीट्स रखकर काम करना बहुत आसान है।",
+      "<strong>3-Side NearEdgeless Profile:</strong> 3 तरफ से बॉर्डरलेस डिज़ाइन जो डुअल-मॉनिटर सेटअप (दो स्क्रीन एक साथ रखने) के लिए सबसे परफेक्ट और सीमलेस (Seamless) है।",
+      "<strong>Vibrant Colors & High Contrast:</strong> लेनोवो का शानदार डिस्प्ले पैनल जो कलर्स को बिल्कुल एक्यूरेट और टेक्स्ट को एकदम डार्क और क्रिस्प (Crisp) रेंडर करता है।",
+      "<strong>75Hz Smooth Refresh Rate:</strong> नॉर्मल 60Hz मॉनिटर के मुकाबले इसमें माउस का मूवमेंट, स्क्रॉलिंग और वीडियो प्लेबैक काफी ज्यादा स्मूथ फील होता है।",
+      "<strong>TÜV Rheinland Eye Comfort:</strong> इंटरनेशनल आई-केयर सर्टिफिकेशन के साथ आता है, जो स्क्रीन की झिलमिलाहट (Flicker) को 100% खत्म कर देता है।",
+      "<strong>Hardware Low Blue Light:</strong> कलर की क्वालिटी को पीला (Yellowish) किए बिना, नीली रोशनी को कम करता है, जिससे आँखों की थकान पूरी तरह दूर रहती है।",
+      "<strong>Anti-Glare Screen:</strong> स्क्रीन पर मैट फिनिश है, जिससे ट्यूबलाइट या सूरज की रोशनी टकराकर आँखों में नहीं चुभती।",
+      "<strong>AMD FreeSync Technology:</strong> इमेजेस को फटने (Tearing) से बचाता है, जिससे ग्राफिक्स-इंटेंस काम और कैज़ुअल गेमिंग बिल्कुल स्मूथ होती है।",
+      "<strong>Ultra-Slim Modern Aesthetic:</strong> मॉनिटर का हेड इतना पतला है कि यह आपके ऑफिस या घर के सेटअप को एक बेहद प्रीमियम लुक देता है।",
+      "<strong>Smart Cable Management:</strong> इसके स्टैंड के अंदर ही केबल्स को छुपाने का रास्ता है, ताकि आपके डेस्क पर तारों का कोई जंजाल न दिखे।",
+      "<strong>Built-in Mobile Phone Stand:</strong> इसके स्टैंड के बेस में एक डेडिकेटेड स्लॉट है, जहाँ आप काम करते समय अपना मोबाइल रखकर नोटिफिकेशन देख सकते हैं।",
+      "<strong>178° Wide Viewing Angle:</strong> एक्सट्रीम एंगल्स से देखने पर भी पिक्चर क्वालिटी, ब्राइटनेस और कलर्स बिल्कुल 100% एक्यूरेट दिखाई देते हैं।",
+      "<strong>Lenovo Artery Software Support:</strong> स्क्रीन को अलग-अलग हिस्सों में बांटने (Split Screen) और डिस्प्ले सेटिंग्स को सीधे माउस से कंट्रोल करने की सुविधा।",
+      "<strong>Versatile Connectivity:</strong> इसमें HDMI और VGA दोनों पोर्ट्स हैं, जिससे इसे डेस्कटॉप, लैपटॉप या पुराने पीसी किसी से भी प्लग-एंड-प्ले किया जा सकता है।",
+      "<strong>3 Years On-Site Warranty:</strong> लेनोवो की तरफ से पूरे 3 साल की टेंशन-फ्री वारंटी, कोई दिक्कत आने पर कंपनी का इंजीनियर आपके घर/ऑफिस आकर सर्विस देगा।"
+    ],
+    config: [
+      // DISPLAY & PANEL SPECIFICATIONS
+      {k: "Display Size", v: "23.8 Inches (60.4 cm)"},
+      {k: "Panel Technology", v: "VA (Vertical Alignment) / IPS Level Display"},
+      {k: "Maximum Resolution", v: "1920 x 1080 (Full HD)"},
+      {k: "Aspect Ratio", v: "16:9"},
+      {k: "Active Area", v: "527.0 mm x 296.4 mm"},
+      {k: "Pixel Pitch", v: "0.274 mm x 0.274 mm"},
+      {k: "Pixel Density (DPI/PPI)", v: "93 PPI"},
+      {k: "Backlight Technology", v: "WLED (White Light Emitting Diode)"},
+      {k: "Viewing Angle (H/V)", v: "178° Horizontal / 178° Vertical"},
+      {k: "Screen Surface Treatment", v: "Anti-Glare (Matte Finish) 3H Hardness"},
+      // PERFORMANCE & VISUALS
+      {k: "Refresh Rate", v: "75 Hz (Smooth Motion via HDMI)"},
+      {k: "Response Time (Extreme Mode)", v: "4 ms"},
+      {k: "Response Time (Normal Mode)", v: "6 ms"},
+      {k: "Response Time (Off Mode)", v: "14 ms"},
+      {k: "Brightness (Typical)", v: "250 cd/m² (Nits)"},
+      {k: "Contrast Ratio (Typical)", v: "3000:1 (Deep Blacks)"},
+      {k: "Dynamic Contrast Ratio", v: "3,000,000:1"},
+      {k: "Color Gamut", v: "72% NTSC (CIE 1931)"},
+      {k: "Color Support", v: "16.7 Million Colors"},
+      {k: "Color Depth", v: "8-bit"},
+      {k: "Sync Technology", v: "AMD FreeSync™ Supported"},
+      // ADVANCED FEATURES
+      {k: "Eye Care Technology", v: "TÜV Rheinland Low Blue Light (Hardware Solution)"},
+      {k: "Flicker-Free Technology", v: "Yes (TÜV Rheinland Eye Comfort Certified)"},
+      {k: "Lenovo Artery Support", v: "Yes (Lenovo Display Control Center)"},
+      {k: "Bezel Design", v: "3-Side NearEdgeless (Ultra-Slim Border)"},
+      {k: "Top/Side Bezel Width", v: "2.0 mm"},
+      {k: "Bottom Bezel Width", v: "22.0 mm"},
+      // CONNECTIVITY & MULTIMEDIA
+      {k: "HDMI Port", v: "1x HDMI 1.4"},
+      {k: "VGA Port (D-Sub)", v: "1x VGA"},
+      {k: "Audio Out", v: "1x 3.5mm Audio Out (For Earphones/Speakers)"},
+      {k: "Built-in Speakers", v: "No"},
+      {k: "Built-in Camera", v: "No"},
+      // POWER & ENERGY
+      {k: "Power Supply", v: "Internal / Integrated"},
+      {k: "Voltage Requirement", v: "AC 100 - 240 V (50/60 Hz)"},
+      {k: "Power Consumption (Typical)", v: "17 W"},
+      {k: "Power Consumption (Maximum)", v: "24 W"},
+      {k: "Power Consumption (Sleep/Standby)", v: "< 0.5 W"},
+      {k: "Power Consumption (Switch-off)", v: "< 0.3 W"},
+      // MECHANICAL & ERGONOMICS
+      {k: "Stand Tilt Angle", v: "-5° forward / +22° backward"},
+      {k: "Swivel / Pivot / Height Adjust", v: "No"},
+      {k: "VESA Mount Compatibility", v: "Yes (100 x 100 mm)"},
+      {k: "Kensington Lock Slot", v: "Yes"},
+      {k: "Smart Cable Management", v: "Yes (Integrated in Stand)"},
+      {k: "Mobile Phone Stand", v: "Yes (Integrated in Base)"},
+      // PHYSICAL DIMENSIONS & WEIGHT
+      {k: "Dimensions with Stand (D x H x W)", v: "183.1 x 434.8 x 539.4 mm"},
+      {k: "Dimensions without Stand (Head Only)", v: "43.0 x 326.2 x 539.4 mm"},
+      {k: "Weight with Stand", v: "3.8 kg (8.4 lbs)"},
+      {k: "Weight without Stand", v: "3.0 kg (6.6 lbs)"},
+      {k: "Package Dimensions", v: "124 x 413 x 633 mm"},
+      {k: "Package Weight", v: "5.3 kg"},
+      // CERTIFICATIONS & COMPLIANCE
+      {k: "Energy Star Certification", v: "ENERGY STAR® 8.0"},
+      {k: "TCO Certification", v: "TCO 9.0"},
+      {k: "EPEAT Rating", v: "EPEAT™ Gold Registered"},
+      {k: "RoHS Compliance", v: "Yes (Lead-Free / Eco-friendly)"},
+      {k: "Volatile Organic Compound", v: "VOC Free"},
+      {k: "Windows Certification", v: "Windows 10, Windows 11 Compatible"}
+    ]
+  },
+  "l24e": {
+    title: "Lenovo L24e-40 Monitor", sub: "23.8-inch | FHD IPS/VA | 75Hz",
+    badge: "📺 Brand New Box Pack", price: "₹ 9,200.00", taxTag: "(Price with 18% GST)",
+    warranty: "3 Years Brand Warranty", boxType: "Original Sealed Box",
+    imgs: [
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783587766/6_zx8bie-Photoroom.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783587766/6_xsq6uh-Photoroom.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783587767/3_bpccgs-Photoroom.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783587766/5_dmclvs-Photoroom.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783587766/4_z2yfk0-Photoroom.png",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1783587765/7_pacihn-Photoroom.png",     
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1782363065/9_bx8kii.jpg",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1782363065/8_dwf2lc.jpg",
+      "https://res.cloudinary.com/dje4iytsn/image/upload/v1782363073/7_bqhkdp.jpg", 
+    ],
+    features: [
+      "<strong>Large 24-Inch Working Canvas:</strong> 23.8 इंच की बड़ी स्क्रीन, जिस पर एक साथ दो सॉफ्टवेयर या एक्सेल की लंबी शीट्स रखकर काम करना बहुत आसान है।",
+      "<strong>3-Side NearEdgeless Profile:</strong> 3 तरफ से बॉर्डरलेस डिज़ाइन जो डुअल-मॉनिटर सेटअप (दो स्क्रीन एक साथ रखने) के लिए सबसे परफेक्ट और सीमलेस (Seamless) है।",
+      "<strong>Vibrant Colors & High Contrast:</strong> लेनोवो का शानदार डिस्प्ले पैनल जो कलर्स को बिल्कुल एक्यूरेट और टेक्स्ट को एकदम डार्क और क्रिस्प (Crisp) रेंडर करता है।",
+      "<strong>75Hz Smooth Refresh Rate:</strong> नॉर्मल 60Hz मॉनिटर के मुकाबले इसमें माउस का मूवमेंट, स्क्रॉलिंग और वीडियो प्लेबैक काफी ज्यादा स्मूथ फील होता है।",
+      "<strong>TÜV Rheinland Eye Comfort:</strong> इंटरनेशनल आई-केयर सर्टिफिकेशन के साथ आता है, जो स्क्रीन की झिलमिलाहट (Flicker) को 100% खत्म कर देता है।",
+      "<strong>Hardware Low Blue Light:</strong> कलर की क्वालिटी को पीला (Yellowish) किए बिना, नीली रोशनी को कम करता है, जिससे आँखों की थकान पूरी तरह दूर रहती है।",
+      "<strong>Anti-Glare Screen:</strong> स्क्रीन पर मैट फिनिश है, जिससे ट्यूबलाइट या सूरज की रोशनी टकराकर आँखों में नहीं चुभती।",
+      "<strong>AMD FreeSync Technology:</strong> इमेजेस को फटने (Tearing) से बचाता है, जिससे ग्राफिक्स-इंटेंस काम और कैज़ुअल गेमिंग बिल्कुल स्मूथ होती है।",
+      "<strong>Ultra-Slim Modern Aesthetic:</strong> मॉनिटर का हेड इतना पतला है कि यह आपके ऑफिस या घर के सेटअप को एक बेहद प्रीमियम लुक देता है।",
+      "<strong>Smart Cable Management:</strong> इसके स्टैंड के अंदर ही केबल्स को छुपाने का रास्ता है, ताकि आपके डेस्क पर तारों का कोई जंजाल न दिखे।",
+      "<strong>Built-in Mobile Phone Stand:</strong> इसके स्टैंड के बेस में एक डेडिकेटेड स्लॉट है, जहाँ आप काम करते समय अपना मोबाइल रखकर नोटिफिकेशन देख सकते हैं।",
+      "<strong>178° Wide Viewing Angle:</strong> एक्सट्रीम एंगल्स से देखने पर भी पिक्चर क्वालिटी, ब्राइटनेस और कलर्स बिल्कुल 100% एक्यूरेट दिखाई देते हैं।",
+      "<strong>Lenovo Artery Software Support:</strong> स्क्रीन को अलग-अलग हिस्सों में बांटने (Split Screen) और डिस्प्ले सेटिंग्स को सीधे माउस से कंट्रोल करने की सुविधा।",
+      "<strong>Versatile Connectivity:</strong> इसमें HDMI और VGA दोनों पोर्ट्स हैं, जिससे इसे डेस्कटॉप, लैपटॉप या पुराने पीसी किसी से भी प्लग-एंड-प्ले किया जा सकता है।",
+      "<strong>3 Years On-Site Warranty:</strong> लेनोवो की तरफ से पूरे 3 साल की टेंशन-फ्री वारंटी, कोई दिक्कत आने पर कंपनी का इंजीनियर आपके घर/ऑफिस आकर सर्विस देगा।"
+    ],
+    config: [
+      // DISPLAY & PANEL SPECIFICATIONS
+      {k: "Display Size", v: "23.8 Inches (60.4 cm)"},
+      {k: "Panel Technology", v: "VA (Vertical Alignment) / IPS Level Display"},
+      {k: "Maximum Resolution", v: "1920 x 1080 (Full HD)"},
+      {k: "Aspect Ratio", v: "16:9"},
+      {k: "Active Area", v: "527.0 mm x 296.4 mm"},
+      {k: "Pixel Pitch", v: "0.274 mm x 0.274 mm"},
+      {k: "Pixel Density (DPI/PPI)", v: "93 PPI"},
+      {k: "Backlight Technology", v: "WLED (White Light Emitting Diode)"},
+      {k: "Viewing Angle (H/V)", v: "178° Horizontal / 178° Vertical"},
+      {k: "Screen Surface Treatment", v: "Anti-Glare (Matte Finish) 3H Hardness"},
+      // PERFORMANCE & VISUALS
+      {k: "Refresh Rate", v: "75 Hz (Smooth Motion via HDMI)"},
+      {k: "Response Time (Extreme Mode)", v: "4 ms"},
+      {k: "Response Time (Normal Mode)", v: "6 ms"},
+      {k: "Response Time (Off Mode)", v: "14 ms"},
+      {k: "Brightness (Typical)", v: "250 cd/m² (Nits)"},
+      {k: "Contrast Ratio (Typical)", v: "3000:1 (Deep Blacks)"},
+      {k: "Dynamic Contrast Ratio", v: "3,000,000:1"},
+      {k: "Color Gamut", v: "72% NTSC (CIE 1931)"},
+      {k: "Color Support", v: "16.7 Million Colors"},
+      {k: "Color Depth", v: "8-bit"},
+      {k: "Sync Technology", v: "AMD FreeSync™ Supported"},
+      // ADVANCED FEATURES
+      {k: "Eye Care Technology", v: "TÜV Rheinland Low Blue Light (Hardware Solution)"},
+      {k: "Flicker-Free Technology", v: "Yes (TÜV Rheinland Eye Comfort Certified)"},
+      {k: "Lenovo Artery Support", v: "Yes (Lenovo Display Control Center)"},
+      {k: "Bezel Design", v: "3-Side NearEdgeless (Ultra-Slim Border)"},
+      {k: "Top/Side Bezel Width", v: "2.0 mm"},
+      {k: "Bottom Bezel Width", v: "22.0 mm"},
+      // CONNECTIVITY & MULTIMEDIA
+      {k: "HDMI Port", v: "1x HDMI 1.4"},
+      {k: "VGA Port (D-Sub)", v: "1x VGA"},
+      {k: "Audio Out", v: "1x 3.5mm Audio Out (For Earphones/Speakers)"},
+      {k: "Built-in Speakers", v: "No"},
+      {k: "Built-in Camera", v: "No"},
+      // POWER & ENERGY
+      {k: "Power Supply", v: "Internal / Integrated"},
+      {k: "Voltage Requirement", v: "AC 100 - 240 V (50/60 Hz)"},
+      {k: "Power Consumption (Typical)", v: "17 W"},
+      {k: "Power Consumption (Maximum)", v: "24 W"},
+      {k: "Power Consumption (Sleep/Standby)", v: "< 0.5 W"},
+      {k: "Power Consumption (Switch-off)", v: "< 0.3 W"},
+      // MECHANICAL & ERGONOMICS
+      {k: "Stand Tilt Angle", v: "-5° forward / +22° backward"},
+      {k: "Swivel / Pivot / Height Adjust", v: "No"},
+      {k: "VESA Mount Compatibility", v: "Yes (100 x 100 mm)"},
+      {k: "Kensington Lock Slot", v: "Yes"},
+      {k: "Smart Cable Management", v: "Yes (Integrated in Stand)"},
+      {k: "Mobile Phone Stand", v: "Yes (Integrated in Base)"},
+      // PHYSICAL DIMENSIONS & WEIGHT
+      {k: "Dimensions with Stand (D x H x W)", v: "183.1 x 434.8 x 539.4 mm"},
+      {k: "Dimensions without Stand (Head Only)", v: "43.0 x 326.2 x 539.4 mm"},
+      {k: "Weight with Stand", v: "3.8 kg (8.4 lbs)"},
+      {k: "Weight without Stand", v: "3.0 kg (6.6 lbs)"},
+      {k: "Package Dimensions", v: "124 x 413 x 633 mm"},
+      {k: "Package Weight", v: "5.3 kg"},
+      // CERTIFICATIONS & COMPLIANCE
+      {k: "Energy Star Certification", v: "ENERGY STAR® 8.0"},
+      {k: "TCO Certification", v: "TCO 9.0"},
+      {k: "EPEAT Rating", v: "EPEAT™ Gold Registered"},
+      {k: "RoHS Compliance", v: "Yes (Lead-Free / Eco-friendly)"},
+      {k: "Volatile Organic Compound", v: "VOC Free"},
+      {k: "Windows Certification", v: "Windows 10, Windows 11 Compatible"}
+    ]
+  }
+};
+
+let currentProdImages = [];
+let slideIndex = 0;
+let isSliderPaused = false; 
+let autoPlayTimer;
+
+// Slide Change Logic
+function showSlide(index) {
+  if (currentProdImages.length === 0) return;
+  if (index >= currentProdImages.length) slideIndex = 0;
+  else if (index < 0) slideIndex = currentProdImages.length - 1;
+  else slideIndex = index;
+
+  const mainImg = document.getElementById("primaryImg");
+  mainImg.style.opacity = 0;
+  setTimeout(() => {
+    mainImg.src = currentProdImages[slideIndex];
+    mainImg.style.opacity = 1;
+  }, 150);
+  
+  // Update Thumbnails
+  document.querySelectorAll('.kkt-thumb').forEach((th, i) => {
+    th.classList.toggle('active', i === slideIndex);
+  });
+}
+
+function startSmartAutoPlay() {
+  if (autoPlayTimer) clearInterval(autoPlayTimer);
+  autoPlayTimer = setInterval(() => {
+    if (!isSliderPaused) showSlide(slideIndex + 1);
+  }, 3000); 
+}
+
+// 🚀 SMART RESUME LOGIC (Click outside or scroll)
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('#mainImgViewer') && !e.target.closest('#kktThumbRow') && !e.target.closest('#lightboxOverlay')) {
+    isSliderPaused = false;
+  }
+});
+document.addEventListener('scroll', () => { isSliderPaused = false; }, {passive: true});
+
+// 🚀 MOUSE WHEEL TO HORIZONTAL SCROLL LOGIC FOR THUMBNAILS
+const thumbRowContainer = document.getElementById('kktThumbRow');
+if(thumbRowContainer) {
+  thumbRowContainer.addEventListener('wheel', function(e) {
+    // अगर माउस से ऊपर/नीचे (Vertical) स्क्रॉल हो रहा है
+    if(e.deltaY !== 0) {
+      e.preventDefault(); // पेज को ऊपर-नीचे जाने से रोकेगा
+      this.scrollLeft += e.deltaY; // वर्टिकल स्क्रॉल को हॉरिजॉन्टल (Left/Right) स्क्रॉल में बदल देगा
+    }
+  });
+}
+
+// 🚀 LOAD PRODUCT DATA FUNCTION
+function loadProductData(key) {
+  const data = kktProducts[key];
+  if(!data) return;
+
+  // Buttons State
+  document.querySelectorAll('.k-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('onclick').includes(`'${key}'`));
+  });
+
+  // Left Panel Data
+  document.getElementById('leftBadge').innerHTML = data.badge;
+  document.getElementById('kktFinalPrice').innerHTML = data.price;
+  document.getElementById('kktTaxTag').innerHTML = data.taxTag;
+  
+  // 🚀 Dynamic GST Calculation Logic (Strictly ONLY for Lenovo Monitors)
+  const gstBox = document.getElementById('kktGstBox');
+  if (key === 'l22e' || key === 'l24e') {
+      gstBox.style.display = 'block';
+      // प्राइस में से सिर्फ नंबर निकालना
+      let numericPrice = parseFloat(data.price.replace(/[^0-9.]/g, ''));
+      
+      // 18% Reverse GST Math
+      let basicValue = numericPrice / 1.18;
+      let gstAmount = numericPrice - basicValue;
+      
+      // वैल्यूज़ को इंडियन करेंसी फॉर्मेट में सेट करना
+      const formatINR = (val) => '₹ ' + val.toLocaleString('en-IN', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+      
+      document.getElementById('kktBasicPrice').innerHTML = formatINR(basicValue);
+      document.getElementById('kktGstAmount').innerHTML = formatINR(gstAmount);
+  } else {
+      gstBox.style.display = 'none'; // i3, i5, aur Mount par hide ho jayega
+  }
+  
+  // Left Panel Table
+  let tableHtml = '';
+  data.config.forEach((c, idx) => {
+    let bRight = (idx % 2 === 0) ? 'border-right: 1px solid rgba(0,184,212,0.3); padding-right: 10px;' : 'padding-left: 10px;';
+    tableHtml += `
+      <div style="display: flex; justify-content: space-between; border-bottom: 1px dashed rgba(255,255,255,0.1); padding-bottom: 6px; ${bRight}">
+        <span style="color: var(--muted); font-size: 11.5px; font-weight: 600;">${c.k}</span>
+        <span style="color: #fff; font-size: 11.5px; font-weight: 700; text-align: right;">${c.v}</span>
+      </div>`;
+  });
+  document.getElementById('dynamicConfigTable').innerHTML = tableHtml;
+
+  // Right Panel Data
+  document.getElementById('rightTitle').innerHTML = data.title;
+  document.getElementById('rightSubTitle').innerHTML = data.sub;
+  document.getElementById('wtyText').innerHTML = data.warranty;
+  document.getElementById('boxText').innerHTML = `📦 ${data.boxType}`;
+  
+  // Right Panel Tabs Content
+  document.getElementById('rightFeatList').innerHTML = data.features.map(f => `<li>${f}</li>`).join('');
+  document.getElementById('rightTechHtml').innerHTML = data.config.map(c => `<div style="margin-bottom:8px; border-bottom:1px dashed rgba(255,255,255,0.05); padding-bottom:5px;"><strong><span style="color:var(--muted)">${c.k}:</span></strong> <span style="float:right; font-weight:700;">${c.v}</span></div>`).join('');
+
+  // WhatsApp Link Update
+  document.getElementById('waLink').href = `https://wa.me/919920300531?text=Hi%20Kamal,%20I%20am%20interested%20in%20the%20${encodeURIComponent(data.title)}.`;
+
+  // Image Setup
+  currentProdImages = data.imgs;
+  slideIndex = 0;
+  
+  let thumbsHtml = '';
+  currentProdImages.forEach((src, idx) => {
+    thumbsHtml += `
+      <div class="kkt-thumb" onclick="isSliderPaused=true; showSlide(${idx});">
+        <img src="${src}" alt="Thumb">
+      </div>`;
+  });
+  document.getElementById('kktThumbRow').innerHTML = thumbsHtml;
+  
+  showSlide(0);
+  isSliderPaused = false; 
+  startSmartAutoPlay();
+}
+
+// Tab Switcher
+function switchRightTab(tabId, element) {
+  document.querySelectorAll('.r-tab-content').forEach(tab => tab.style.display = 'none');
+  document.querySelectorAll('.kkt-tabs .t-btn').forEach(btn => btn.classList.remove('active'));
+  document.getElementById(tabId).style.display = 'block';
+  element.classList.add('active');
+}
+
+// 🚀 LIGHTBOX (ZOOM) LOGIC
+function openMainLightbox() {
+  isSliderPaused = true;
+  
+  let overlay = document.createElement("div");
+  overlay.id = "lightboxOverlay";
+  overlay.style.cssText = "position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.95); z-index:99999; display:flex; justify-content:center; align-items:center; flex-direction:column; backdrop-filter:blur(5px); touch-action:none; animation: fadeInScale 0.3s ease-out;";
+  
+  let closeBtn = `<div style="position:absolute; top:15px; right:20px; color:#fff; font-size:35px; font-weight:bold; cursor:pointer; z-index:100000;" onclick="this.parentElement.remove(); isSliderPaused=false;">&times;</div>`;
+  let imgStr = `<img id="zoomedImg" src="${currentProdImages[slideIndex]}" style="max-width:95vw; max-height:85vh; object-fit:contain; border-radius:10px; box-shadow:0 10px 40px rgba(0,184,212,0.4); transition: transform 0.1s ease-out;">`;
+  let swipeText = `<div style="position:absolute; bottom:20px; color:rgba(255,255,255,0.5); font-size:12px; font-weight:bold; letter-spacing:1px;">SWIPE LEFT / RIGHT TO NAVIGATE (PINCH TO ZOOM)</div>`;
+  
+  overlay.innerHTML = closeBtn + imgStr + swipeText;
+  
+  // Logic for swipe navigation inside overlay
+  let startX = 0;
+  overlay.addEventListener('touchstart', (e) => { startX = e.touches[0].pageX; }, {passive: true});
+  overlay.addEventListener('touchend', (e) => {
+    let diff = e.changedTouches[0].pageX - startX;
+    if (diff > 50) { 
+        slideIndex = (slideIndex - 1 + currentProdImages.length) % currentProdImages.length; 
+        document.getElementById("zoomedImg").src = currentProdImages[slideIndex];
+        showSlide(slideIndex);
+    } else if (diff < -50) { 
+        slideIndex = (slideIndex + 1) % currentProdImages.length; 
+        document.getElementById("zoomedImg").src = currentProdImages[slideIndex];
+        showSlide(slideIndex);
+    }
+  }, {passive: true});
+
+  // Basic Pinch to zoom logic
+  let scale = 1;
+  let initialDistance = 0;
+  overlay.addEventListener("touchstart", (e) => {
+    if (e.touches.length === 2) {
+      initialDistance = Math.hypot(e.touches[0].pageX - e.touches[1].pageX, e.touches[0].pageY - e.touches[1].pageY);
+    }
+  }, { passive: true });
+  overlay.addEventListener("touchmove", (e) => {
+    if (e.touches.length === 2) {
+      e.preventDefault(); 
+      let currentDistance = Math.hypot(e.touches[0].pageX - e.touches[1].pageX, e.touches[0].pageY - e.touches[1].pageY);
+      let newScale = scale * (currentDistance / initialDistance);
+      newScale = Math.min(Math.max(1, newScale), 4); // max zoom 4x
+      document.getElementById("zoomedImg").style.transform = `scale(${newScale})`;
+    }
+  }, { passive: false });
+  overlay.addEventListener("touchend", (e) => {
+     if (e.touches.length < 2) {
+        let img = document.getElementById("zoomedImg");
+        if(img) scale = parseFloat(img.style.transform.replace(/[^0-9.]/g, '')) || 1;
+     }
+  }, {passive: true});
+
+  document.body.appendChild(overlay);
+}
+
+// Initial Load
+window.addEventListener('DOMContentLoaded', () => {
+  loadProductData('i3'); // Default i3 load hoga
+});
+</script>
+</body>
+</html>
