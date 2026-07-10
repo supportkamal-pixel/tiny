@@ -106,7 +106,7 @@ h1.pkg-title { font-size:clamp(24px, 3vw, 32px); font-weight:900; color:#fff; li
 /* 🚀 Active State (Blue Gradient - Kept exactly the same) */
 .k-btn.active { background: linear-gradient(135deg, #00b8d4, #0052d4); color: #fff; border-color: #00e676; box-shadow: 0 5px 15px rgba(0, 184, 212, 0.4); transform: translateY(-2px); }
 
-/* 🚀 Force-Apply CSS to clear everything else */
+/* 🚀 Amazon Style - Clean White Product Box */
 .hero-slider-box { 
     width: 100% !important; 
     height: 480px !important; 
@@ -118,49 +118,68 @@ h1.pkg-title { font-size:clamp(24px, 3vw, 32px); font-weight:900; color:#fff; li
     display: flex !important; 
     align-items: center !important; 
     justify-content: center !important; 
-    border: 1px solid rgba(0,0,0,0.1) !important; 
     
-    /* Pehle ka sab kuch delete karke yeh force kar rahe hain */
-    background-image: none !important; 
-    background-color: #f5f5f7 !important; /* Apple style light grey base */
-    background: radial-gradient(circle at 50% 50%, #754f7d75 0%, #47424b 100%) !important;
+    /* 1. Pure White Background (No gradients, no headaches) */
+    background: #ffffff !important; 
     
-    /* Animation - itna slow ki bas feeling aaye */
-    animation: ultraSlowFade 60s ease infinite !important;
+    /* 2. Animations Removed */
+    animation: none !important; 
     
-    box-shadow: inset 0 0 60px rgba(0,0,0,0.03), 0 4px 15px rgba(0,0,0,0.05) !important;
+    /* 3. Amazon style minimal border & extremely light container shadow */
+    border: 1px solid #e7e7e7 !important; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04) !important; 
 }
 
-@keyframes ultraSlowFade {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
+/* 🚀 Amazon Style - Minimal Image Shadow (लेंथ और डार्कनेस एकदम कम कर दी है) */
+.hero-slider-box img {
+    /* सिर्फ हल्की सी डेप्थ देने के लिए बहुत ही सॉफ्ट शैडो */
+    filter: drop-shadow(0px 6px 8px rgba(0, 0, 0, 0.462)) !important; 
 }
 
-/* 🚀 Animation for Moving Colors */
-@keyframes gradientShift {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-}
-/* (::before वाला पुराना डॉट कोड हटा दिया गया है) */
 
 /* 🚀 Perfect Centering Logic for ALL Image Sizes/Aspect Ratios */
 .h-slide { position: absolute; top: 50%; left: 50%; max-width: 92%; max-height: 92%; width: auto; height: auto; object-fit: contain; opacity: 0; transition: opacity 1.2s ease-in-out, transform 1.2s ease-in-out; transform: translate(-50%, -50%) scale(0.96); z-index: 2; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.6)); }
 .h-slide.active { opacity: 1; transform: translate(-50%, -50%) scale(1.02); }
 
-/* 🚀 Thumbnails Row Fix: (flex-shrink: 0 से ये सिकुड़ेंगे नहीं, और overflow-y: hidden से वर्टिकल स्क्रॉल हट जाएगा) */
+/* 🚀 Thumbnails Row Fix: (scroll logic remains exactly the same) */
 .kkt-thumb-row { display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden; padding: 5px 0 15px 0; scroll-behavior: smooth; flex-shrink: 0; min-height: 95px; align-items: center; }
-/* 🚀 Custom Smart Scrollbar for Thumbnails */
 .kkt-thumb-row::-webkit-scrollbar { display: block; height: 6px; }
 .kkt-thumb-row::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); border-radius: 10px; }
 .kkt-thumb-row::-webkit-scrollbar-thumb { background: var(--brand-new); border-radius: 10px; }
 .kkt-thumb-row { scrollbar-width: thin; scrollbar-color: var(--brand-new) rgba(255,255,255,0.05); }
 
-.kkt-thumb { width: 70px; height: 70px; border: 2px solid transparent; border-radius: 8px; cursor: pointer; padding: 4px; background: rgba(0,0,0,0.4); transition: 0.3s; flex-shrink: 0; opacity: 0.6; }
-.kkt-thumb img { width: 100%; height: 100%; object-fit: contain; }
-.kkt-thumb:hover { opacity: 1; border-color: rgba(255,255,255,0.5); }
-.kkt-thumb.active { border-color: var(--brand-new); opacity: 1; background: rgba(0,184,212,0.1); box-shadow: 0 0 10px rgba(0,184,212,0.4); }
+/* 🚀 Decent Soft Ash Grey Background for Thumbnails */
+.kkt-thumb { 
+    width: 70px; 
+    height: 70px; 
+    border: 2px solid transparent; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    padding: 4px; 
+    background: #e9ecef !important; /* 👈 डिसेंट लाइट ग्रे बैकग्राउंड */
+    transition: 0.3s; 
+    flex-shrink: 0; 
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.03), 0 4px 8px rgba(0,0,0,0.1) !important;
+}
+
+/* 🚀 Magic Blend Mode */
+.kkt-thumb img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: contain; 
+    mix-blend-mode: multiply !important; /* 👈 इमेज के वाइट हिस्से को बैकग्राउंड में घोल देगा */
+}
+
+.kkt-thumb:hover { 
+    border-color: #b0bec5 !important; 
+}
+
+/* 🚀 Active Thumbnail (White to Stand Out) */
+.kkt-thumb.active { 
+    background: #ffffff !important; /* 👈 सेलेक्टेड वाला एकदम वाइट रहेगा */
+    border-color: var(--brand-new) !important; 
+    box-shadow: 0 0 15px rgba(0,184,212,0.4) !important; 
+}
 
 /* 🚀 Trust Badges - Dynamic Single Line Logic */
 .trust-badges { 
@@ -237,7 +256,7 @@ h1.pkg-title { font-size:clamp(24px, 3vw, 32px); font-weight:900; color:#fff; li
 .stat-num { font-size: 24px; font-weight: 900; color: var(--gold); }
 .stat-label { font-size: 12px; color: #fff; font-weight: 600; text-transform: uppercase; }
 .brands-title { font-size: 13px; font-weight: 800; color: rgba(255,255,255,0.6); text-transform: uppercase; margin-bottom: 20px; letter-spacing: 2px; text-align: center; width: 100%; }
-.brand-logo-img { max-width: 280px; max-height: 140px; object-fit: contain; margin: 0 auto; display: block; filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.6)); }
+.brand-logo-img { max-width: 200px; max-height: 100px; object-fit: contain; margin: 0 auto; display: block; filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.6)); }
 .brand-animate { animation: brandSpinFadeImg 2.5s ease-in-out forwards; }
 @keyframes brandSpinFadeImg { 0% { opacity: 0; transform: perspective(400px) rotateX(90deg) scale(0.5); } 20% { opacity: 1; transform: perspective(400px) rotateX(0deg) scale(1.1); } 80% { opacity: 1; transform: perspective(400px) rotateX(0deg) scale(1); } 100% { opacity: 0; transform: perspective(400px) rotateX(-90deg) scale(0.8); } }
 
@@ -252,6 +271,50 @@ h1.pkg-title { font-size:clamp(24px, 3vw, 32px); font-weight:900; color:#fff; li
 
 /* Lightbox Animation */
 @keyframes fadeInScale { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: scale(1); } }
+
+@media (max-width: 768px) {
+    
+    /* 1. बटन्स का डब्बा (Wrap चालू करें) */
+    .kkt-switch-btns {
+        display: flex !important;
+        flex-wrap: wrap !important; /* 👈 यह कटने से रोकेगा और बटन्स को नीचे भेज देगा */
+        justify-content: center !important; /* 👈 नीचे वाले 2 बटन्स को एकदम बीच (Center) में रखेगा */
+        gap: 6px !important; /* बटन्स के बीच का गैप */
+        width: 100% !important;
+        padding-bottom: 10px !important;
+    }
+
+    /* 2. हर बटन का साइज़ (एक लाइन में सिर्फ 3 बटन फिट करने का फॉर्मूला) */
+    .kkt-switch-btns .k-btn {
+        flex: 0 0 calc(33.33% - 6px) !important; /* 👈 100% जगह को 3 बराबर हिस्सों में बांटेगा */
+        max-width: calc(33.33% - 6px) !important;
+        padding: 8px 2px !important; /* जगह बचाने के लिए पैडिंग कम की */
+        font-size: 11px !important; /* 3 लंबे नाम एक लाइन में फिट करने के लिए फॉन्ट 11px */
+        text-align: center !important;
+        white-space: nowrap !important; /* टेक्स्ट को 2 लाइन में नहीं टूटने देगा */
+    }
+}
+
+/* 💻 1. डेस्कटॉप व्यू: डेस्कटॉप पर स्वाइप टेक्स्ट को छुपा कर रखें */
+#lbSwipeText {
+    display: none !important;
+}
+
+/* 📱 2. MOBILE PRO LIGHTBOX FIX */
+@media (max-width: 768px) {
+    /* 🔴 लेफ्ट और राइट बटन्स को मोबाइल में 100% गायब करें */
+    #lbPrev, #lbNext { 
+        display: none !important; 
+    }
+}
+
+/* 🚀 टेक्स्ट को स्मूथली गायब करने का एनिमेशन (4 सेकंड बाद) */
+@keyframes fadeOutText {
+    0% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { opacity: 0; visibility: hidden; }
+}
+
 </style>
 </head>
 <body>
@@ -337,18 +400,19 @@ h1.pkg-title { font-size:clamp(24px, 3vw, 32px); font-weight:900; color:#fff; li
     </div>
   </div>
 
-  <!-- 🔲 RIGHT PANEL: Controls, Tabs & Badges -->
-  <div class="right-panel-wrapper"> <!-- 🚀 Naya Wrapper Start -->
-    <div class="dash-right">
-      
-      <!-- Dynamic Buttons (Switchers) -->
-      <div class="kkt-switch-btns">
-        <button class="k-btn active" onclick="loadProductData('i3')">Dell Tiny i3</button>
-        <button class="k-btn" onclick="loadProductData('i5')">Dell Tiny i5</button>        
-        <button class="k-btn" onclick="loadProductData('l22e')">Monitor 22"</button>
-        <button class="k-btn" onclick="loadProductData('l24e')">Monitor 24"</button>
-        <button class="k-btn" onclick="loadProductData('mount')">Mounting</button>
-      </div>
+
+
+ <div class="right-panel-wrapper"> <div class="dash-right" id="rightCardWrapper">
+  
+    <div class="kkt-switch-btns" id="productActionButtons">
+      <button class="k-btn active" onclick="loadProductData('i3')">Dell Tiny i3</button>
+      <button class="k-btn" onclick="loadProductData('i5')">Dell Tiny i5</button>        
+      <button class="k-btn" onclick="loadProductData('l22e')">Monitor 22"</button>
+      <button class="k-btn" onclick="loadProductData('l24e')">Monitor 24"</button>
+      <button class="k-btn" onclick="loadProductData('mount')">Mounting</button>
+    </div>
+
+    
 
       <!-- Title & Subtitle -->
       <h1 class="pkg-title" id="rightTitle" style="margin-top: 10px;">Dell OptiPlex 3060 Micro</h1>
@@ -1178,37 +1242,98 @@ function switchRightTab(tabId, element) {
   element.classList.add('active');
 }
 
-// 🚀 LIGHTBOX (ZOOM) LOGIC
+// 🚀 LIGHTBOX (ZOOM) LOGIC - ULTRA PRO FIX (With All Handlers & Buttons)
 function openMainLightbox() {
   isSliderPaused = true;
   
   let overlay = document.createElement("div");
   overlay.id = "lightboxOverlay";
-  overlay.style.cssText = "position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.95); z-index:99999; display:flex; justify-content:center; align-items:center; flex-direction:column; backdrop-filter:blur(5px); touch-action:none; animation: fadeInScale 0.3s ease-out;";
   
-  let closeBtn = `<div style="position:absolute; top:15px; right:20px; color:#fff; font-size:35px; font-weight:bold; cursor:pointer; z-index:100000;" onclick="this.parentElement.remove(); isSliderPaused=false;">&times;</div>`;
-  let imgStr = `<img id="zoomedImg" src="${currentProdImages[slideIndex]}" style="max-width:95vw; max-height:85vh; object-fit:contain; border-radius:10px; box-shadow:0 10px 40px rgba(0,184,212,0.4); transition: transform 0.1s ease-out;">`;
-  let swipeText = `<div style="position:absolute; bottom:20px; color:rgba(255,255,255,0.5); font-size:12px; font-weight:bold; letter-spacing:1px;">SWIPE LEFT / RIGHT TO NAVIGATE (PINCH TO ZOOM)</div>`;
+  // Premium Glassmorphism Background
+  overlay.style.cssText = "position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(15,15,20,0.85); z-index:99999; display:flex; justify-content:center; align-items:center; flex-direction:column; backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); touch-action:none; animation: fadeInScale 0.3s ease-out;";
   
-  overlay.innerHTML = closeBtn + imgStr + swipeText;
+  // 1. Close Button
+  let closeBtn = `<div id="lbClose" style="position:absolute; top:15px; right:20px; color:#fff; font-size:40px; font-weight:bold; cursor:pointer; z-index:100000; line-height:1;">&times;</div>`;
   
-  // Logic for swipe navigation inside overlay
+  // 2. Next / Prev Buttons (Premium Glass Look)
+  let prevBtn = `<div id="lbPrev" style="position:absolute; left:3%; top:50%; transform:translateY(-50%); color:white; font-size:25px; cursor:pointer; background:rgba(255,255,255,0.05); padding:15px 20px; border-radius:10px; z-index:100000; border:1px solid rgba(255,255,255,0.1); backdrop-filter:blur(5px); user-select:none;">&#10094;</div>`;
+  
+  let nextBtn = `<div id="lbNext" style="position:absolute; right:3%; top:50%; transform:translateY(-50%); color:white; font-size:25px; cursor:pointer; background:rgba(255,255,255,0.05); padding:15px 20px; border-radius:10px; z-index:100000; border:1px solid rgba(255,255,255,0.1); backdrop-filter:blur(5px); user-select:none;">&#10095;</div>`;
+  
+  // 3. Floating Image
+  let imgStr = `<img id="zoomedImg" src="${currentProdImages[slideIndex]}" style="max-width:85vw; max-height:80vh; object-fit:contain; filter: drop-shadow(0px 15px 35px rgba(0,0,0,0.8)); transition: transform 0.1s ease-out; z-index:99999;">`;
+  
+ // 4. Swipe Text (सिर्फ मोबाइल के लिए) - Safe Bottom Margin
+  let swipeText = "";
+  if (window.innerWidth <= 768) {
+      swipeText = `<div style="position:absolute; bottom:100px; left:50%; transform:translateX(-50%); color:#fff; font-size:12px; font-weight:bold; letter-spacing:1px; text-align:center; background:rgba(0,0,0,0.7); padding:10px 20px; border-radius:20px; pointer-events:none; z-index:100000; white-space:nowrap; animation: fadeOutText 4s forwards; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">👈 Swipe to change image 👉</div>`;
+  }
+  
+  overlay.innerHTML = closeBtn + prevBtn + imgStr + nextBtn + swipeText;
+  document.body.appendChild(overlay);
+
+  // 🚀 Mobile Back Button Fix (नकली हिस्ट्री बनाना)
+  window.history.pushState({ popup: "open" }, "", "#zoomed");
+
+  // ==========================================
+  // 🚀 ALL HANDLERS (CLICK, KEYBOARD, SWIPE)
+  // ==========================================
+
+  // Helper: Close Lightbox Function
+  const closeLightbox = () => {
+      overlay.remove();
+      isSliderPaused = false;
+      document.removeEventListener("keydown", keyHandler); // कीबोर्ड इवेंट को क्लियर करना ज़रूरी है
+  };
+
+  // Helper: Change Image Function
+  const changeImage = (dir) => {
+      slideIndex = (slideIndex + dir + currentProdImages.length) % currentProdImages.length;
+      document.getElementById("zoomedImg").src = currentProdImages[slideIndex];
+      // मेन पेज के छोटे थंबनेल को भी सिंक करने के लिए
+      if(typeof showSlide === 'function') showSlide(slideIndex); 
+  };
+
+  // ✅ HANDLER 1: Close Button Click
+  document.getElementById('lbClose').addEventListener('click', closeLightbox);
+
+  // ✅ HANDLER 2: Outside Click (बैकग्राउंड पर क्लिक करने से बंद होगा)
+  overlay.addEventListener('click', (e) => {
+      // अगर क्लिक सिर्फ डार्क ओवरले पर हुआ है (इमेज या बटन पर नहीं), तब ही बंद करो
+      if (e.target === overlay) {
+          closeLightbox();
+      }
+  });
+
+  // ✅ HANDLER 3: Keyboard Shortcuts (Esc to close, Arrows to change)
+  const keyHandler = (e) => {
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") changeImage(-1);
+      if (e.key === "ArrowRight") changeImage(1);
+  };
+  document.addEventListener("keydown", keyHandler);
+
+  // ✅ HANDLER 4: Next & Prev Button Clicks
+  document.getElementById('lbPrev').addEventListener('click', (e) => {
+      e.stopPropagation(); // क्लिक को बैकग्राउंड तक जाने से रोकना
+      changeImage(-1);
+  });
+  
+  document.getElementById('lbNext').addEventListener('click', (e) => {
+      e.stopPropagation(); 
+      changeImage(1);
+  });
+
+  // ✅ HANDLER 5: Swipe Navigation for Mobile
   let startX = 0;
   overlay.addEventListener('touchstart', (e) => { startX = e.touches[0].pageX; }, {passive: true});
   overlay.addEventListener('touchend', (e) => {
     let diff = e.changedTouches[0].pageX - startX;
-    if (diff > 50) { 
-        slideIndex = (slideIndex - 1 + currentProdImages.length) % currentProdImages.length; 
-        document.getElementById("zoomedImg").src = currentProdImages[slideIndex];
-        showSlide(slideIndex);
-    } else if (diff < -50) { 
-        slideIndex = (slideIndex + 1) % currentProdImages.length; 
-        document.getElementById("zoomedImg").src = currentProdImages[slideIndex];
-        showSlide(slideIndex);
-    }
+    if (diff > 50) changeImage(-1); // Swipe Right -> Previous
+    else if (diff < -50) changeImage(1); // Swipe Left -> Next
   }, {passive: true});
 
-  // Basic Pinch to zoom logic
+  // ✅ HANDLER 6: Pinch to Zoom
   let scale = 1;
   let initialDistance = 0;
   overlay.addEventListener("touchstart", (e) => {
@@ -1216,6 +1341,7 @@ function openMainLightbox() {
       initialDistance = Math.hypot(e.touches[0].pageX - e.touches[1].pageX, e.touches[0].pageY - e.touches[1].pageY);
     }
   }, { passive: true });
+  
   overlay.addEventListener("touchmove", (e) => {
     if (e.touches.length === 2) {
       e.preventDefault(); 
@@ -1225,20 +1351,76 @@ function openMainLightbox() {
       document.getElementById("zoomedImg").style.transform = `scale(${newScale})`;
     }
   }, { passive: false });
+  
   overlay.addEventListener("touchend", (e) => {
      if (e.touches.length < 2) {
         let img = document.getElementById("zoomedImg");
         if(img) scale = parseFloat(img.style.transform.replace(/[^0-9.]/g, '')) || 1;
      }
   }, {passive: true});
-
-  document.body.appendChild(overlay);
 }
 
 // Initial Load
 window.addEventListener('DOMContentLoaded', () => {
   loadProductData('i3'); // Default i3 load hoga
 });
+
+// 🚀 ULTRA-PRO RESPONSIVE TELEPORTATION LOGIC
+// यह कोड मोबाइल में बटन्स को ऑटोमैटिकली लेफ्ट इमेज कार्ड के ऊपर शिफ्ट कर देगा!
+function manageResponsiveLayout() {
+    const buttons = document.getElementById("productActionButtons"); // आपके बटन्स का कंटेनर
+    const leftCard = document.getElementById("mainImgViewer");       // आपका लेफ्ट इमेज व्यूअर
+    const rightCard = document.getElementById("rightCardWrapper");   // आपका राइट साइड का डिटेल्स कार्ड
+
+    // अगर कोई भी एलिमेंट मिसिंग है तो कोड रन नहीं होगा (सेफ्टी चेक)
+    if (!buttons || !leftCard || !rightCard) return;
+
+    if (window.innerWidth <= 768) {
+        // 📱 Mobile Mode: बटन्स को लेफ्ट कार्ड के ठीक पहले (ऊपर) इंसर्ट करो
+        if (buttons.nextElementSibling !== leftCard) {
+            leftCard.parentNode.insertBefore(buttons, leftCard);
+        }
+    } else {
+        // 💻 Desktop Mode: बटन्स को वापस राइट कार्ड के अंदर सबसे ऊपर भेज दो
+        if (buttons.parentNode !== rightCard) {
+            rightCard.insertBefore(buttons, rightCard.firstChild);
+        }
+    }
+}
+
+// 🚀 स्क्रीन लोड होने पर और रीसाइज होने पर इस फंक्शन को ट्रिगर करें
+window.addEventListener('resize', manageResponsiveLayout);
+window.addEventListener('DOMContentLoaded', manageResponsiveLayout);
+
+// ========================================================= //
+// 🚀 LIGHTBOX MOBILE BACK BUTTON & CLOSE LOGIC 
+// ========================================================= //
+
+// 1. जब यूज़र मोबाइल का 'Back' बटन दबाएगा
+window.addEventListener('popstate', function() {
+    let overlay = document.getElementById("lightboxOverlay");
+    if (overlay) {
+        overlay.remove(); // लाइटबॉक्स बंद कर दो
+        if (typeof isSliderPaused !== 'undefined') isSliderPaused = false; // बैकग्राउंड स्लाइडर चालू कर दो
+    }
+});
+
+// 2. जब यूज़र खुद 'X' (Close) बटन या ब्लैक बैकग्राउंड पर क्लिक करेगा
+document.addEventListener('click', function(e) {
+    if (e.target.id === 'lbClose' || e.target.id === 'lightboxOverlay') {
+        let overlay = document.getElementById("lightboxOverlay");
+        if (overlay) {
+            // अगर URL में #zoomed है, तो history.back() करें, जिससे मोबाइल का सिस्टम सही रहे
+            if (window.location.hash === '#zoomed') {
+                window.history.back(); 
+            } else {
+                overlay.remove();
+                if (typeof isSliderPaused !== 'undefined') isSliderPaused = false;
+            }
+        }
+    }
+});
+
 </script>
 </body>
 </html>
